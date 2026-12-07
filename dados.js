@@ -272,7 +272,7 @@ Diferente do que alguns pensam, Maria Padilha não trabalha com magias negativas
 Quem chega até ela com o coração sujo, ela manda embora. Quem chega com humildade e respeito, ela acolhe como filho.
 
 🌹 Salve Maria Padilha! Que suas rosas abram todos os caminhos e que suas saias rodadas varram para longe o que não presta! 🌹`
-}
+},
     
     "sete-saias": {
         titulo: "Pombogira Sete Saias | A Dança dos Ventos",

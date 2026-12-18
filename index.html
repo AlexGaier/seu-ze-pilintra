@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
   
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://cdnjs.cloudflare.com https://utteranc.es https://pagead2.googlesyndication.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://placehold.co https://i.imgur.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com; connect-src 'self' https://www.google-analytics.com https://api.countapi.xyz https://pagead2.googlesyndication.com; frame-src https://utteranc.es https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com; frame-ancestors 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://cdnjs.cloudflare.com https://*.disqus.com https://*.disquscdn.com https://pagead2.googlesyndication.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://*.disquscdn.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://placehold.co https://i.imgur.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.disquscdn.com https://referrer.disqus.com; connect-src 'self' https://www.google-analytics.com https://api.countapi.xyz https://pagead2.googlesyndication.com https://*.disqus.com https://*.disquscdn.com; frame-src https://disqus.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com; frame-ancestors 'none';">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta http-equiv="X-XSS-Protection" content="1; mode=block">
   <meta http-equiv="X-Frame-Options" content="DENY">
@@ -1203,13 +1203,21 @@
       💬 Comentários
     </h4>
     
-    <script src="https://utteranc.es/client.js"
-            repo="AlexGaier/seu-ze-pilintra"
-            issue-term="pathname"
-            theme="github-light"
-            crossorigin="anonymous"
-            async>
+    <div id="disqus_thread"></div>
+    <script>
+      var disqus_config = function () {
+        this.page.url = 'https://alexgaier.github.io/seu-ze-pilintra/';
+        this.page.identifier = 'home';
+        this.language = 'pt_BR';
+      };
+      (function() {
+        var d = document, s = d.createElement('script');
+        s.src = 'https://seu-ze-pilintra.disqus.com/embed.js';
+        s.setAttribute('data-timestamp', +new Date());
+        (d.head || d.body).appendChild(s);
+      })();
     </script>
+    <noscript>Ative o JavaScript para ver os comentários.</noscript>
   </div>
 
   </div>

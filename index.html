@@ -2837,140 +2837,793 @@ Laroyê, Seu Zé Pilintra! Que sua luz, seu sorriso e seu lenço branco limpem a
   const resultsList = document.getElementById('resultsList');
 
   const conteudosBusca = [
-  // Artigos
-  { titulo: "⚡ Diferença entre Zé Pilintra e Exu", descricao: "Entenda as diferenças entre o Malandro de Luz e os Guardiões da Lei.", link: "diferenca-ze-pilintra-exu.html" },
-  { titulo: "🙏 Orações para Seu Zé Pilintra", descricao: "Orações poderosas para abrir caminhos, amor, dinheiro, saúde e proteção.", link: "oracao-ze-pilintra-diversos-pedidos.html" },
-  
-  // Entidade principal
-  { titulo: "⚡ Seu Zé Pilintra", descricao: "A história e os ensinamentos do Guardião da Lei, o Malandro de Luz.", link: "#", tipo: "entidade", id: "ze-pilintra" },
-  
-  // Exus
-  { titulo: "🔥 Exu Tranca Rua", descricao: "Fechador de demandas, engenheiro da ordem espiritual.", link: "#", tipo: "entidade", id: "tranca-rua" },
-  { titulo: "🔥 Exu Marabô", descricao: "Senhor das folhas, guardião das matas.", link: "#", tipo: "entidade", id: "marabo" },
-  { titulo: "🔥 Exu Caveira", descricao: "Senhor das almas, regente dos cemitérios.", link: "#", tipo: "entidade", id: "caveira" },
-  { titulo: "🔥 Exu Capa Preta", descricao: "Senhor do ocultismo, guardião da magia.", link: "#", tipo: "entidade", id: "capa-preta" },
-  { titulo: "🔥 Exu Morcego", descricao: "Senhor dos portais, guardião das sombras.", link: "#", tipo: "entidade", id: "morcego" },
-  { titulo: "🔥 Exu Sete Encruzilhadas", descricao: "Senhor dos caminhos e das escolhas.", link: "#", tipo: "entidade", id: "sete-encruzilhadas" },
-  { titulo: "🔥 Exu Veludo", descricao: "Cavalheiro da diplomacia, senhor das causas justas.", link: "#", tipo: "entidade", id: "veludo" },
-  { titulo: "🔥 Exu Meia-Noite", descricao: "Senhor do tempo e dos portais da noite.", link: "#", tipo: "entidade", id: "meia-noite" },
-  { titulo: "🔥 Exu do Lodo", descricao: "Purificador das águas paradas, senhor das profundezas.", link: "#", tipo: "entidade", id: "do-lodo" },
-  { titulo: "🔥 Exu Tiriri", descricao: "Senhor do discernimento, guardião da verdade.", link: "#", tipo: "entidade", id: "tiriri" },
-  { titulo: "🔥 Exu Gira Mundo", descricao: "Senhor das mudanças, guardião da lei do retorno.", link: "#", tipo: "entidade", id: "gira-mundo" },
-  { titulo: "🔥 Exu Brasa", descricao: "Purificador pelo fogo, senhor da transmutação.", link: "#", tipo: "entidade", id: "brasa" },
-  { titulo: "🔥 Exu Pimenta", descricao: "Guardião da defesa ativa, senhor da virada de mesa.", link: "#", tipo: "entidade", id: "pimenta" },
-  { titulo: "🔥 Exu Sete Facas", descricao: "Executor da justiça, senhor dos cortes precisos.", link: "#", tipo: "entidade", id: "7-facas" },
-  { titulo: "🔥 Exu Pingue-Fogo", descricao: "Mensageiro veloz, senhor das respostas rápidas.", link: "#", tipo: "entidade", id: "pingue-fogo" },
-  
-  // Pombogiras
-  { titulo: "🌹 Maria Padilha", descricao: "Rainha das Encruzilhadas, protetora das mulheres.", link: "#", tipo: "entidade", id: "maria-padilha" },
-  { titulo: "🌹 Sete Saias", descricao: "A dança dos ventos, senhora das transformações.", link: "#", tipo: "entidade", id: "sete-saias" },
-  { titulo: "🌹 Maria Mulambo", descricao: "Mãe dos excluídos, advogada dos desesperados.", link: "#", tipo: "entidade", id: "maria-mulambo" },
-  { titulo: "🌹 Dama da Noite", descricao: "Elegância do mistério, senhora da intuição.", link: "#", tipo: "entidade", id: "dama-da-noite" },
-  { titulo: "🌹 Rosa Caveira", descricao: "Beleza da transição, força dos ciclos.", link: "#", tipo: "entidade", id: "rosa-caveira" },
-  { titulo: "🌹 Menina", descricao: "Alegria da renovação, esperança dos novos começos.", link: "#", tipo: "entidade", id: "menina" },
-  { titulo: "🌹 Figueira", descricao: "Sabedoria ancestral, força das raízes.", link: "#", tipo: "entidade", id: "figueira" },
-  { titulo: "🌹 Cigana", descricao: "Liberdade que caminha, sorte que dança.", link: "#", tipo: "entidade", id: "cigana" },
-  { titulo: "🌹 Maria Quitéria", descricao: "Guerreira espiritual, força da mulher que luta.", link: "#", tipo: "entidade", id: "maria-quiteria" },
-  { titulo: "🌹 Navalha", descricao: "Corte preciso, proteção contra a falsidade.", link: "#", tipo: "entidade", id: "navalha" },
-  { titulo: "🌹 do Cemitério", descricao: "Guardiã da passagem, senhora do silêncio.", link: "#", tipo: "entidade", id: "do-cemiterio" },
-  { titulo: "🌹 das Almas", descricao: "Socorrista espiritual, mãe dos espíritos sofredores.", link: "#", tipo: "entidade", id: "das-almas" },
-  { titulo: "🌹 7 Cravos", descricao: "Senhora da fortuna, mestra do sucesso.", link: "#", tipo: "entidade", id: "7-cravos" },
-  { titulo: "🌹 Rosa Vermelha", descricao: "Paixão ardente, força do amor verdadeiro.", link: "#", tipo: "entidade", id: "rosa-vermelha" },
-  { titulo: "🌹 Cigana das Almas", descricao: "Vidente dos destinos, curandeira das dores da alma.", link: "#", tipo: "entidade", id: "cigana-das-almas" },
-  
-  // PRETOS-VELHOS (15)
-  { titulo: "🙏 Pai João de Aruanda", descricao: "A sabedoria da humildade e da caridade.", link: "#", tipo: "entidade", id: "pai-joao" },
-  { titulo: "🙏 Pai Benedito de Aruanda", descricao: "O manso curador das dores da alma.", link: "#", tipo: "entidade", id: "pai-benedito" },
-  { titulo: "🙏 Pai José de Aruanda", descricao: "Conselheiro da paz e da harmonia familiar.", link: "#", tipo: "entidade", id: "pai-jose" },
-  { titulo: "🙏 Pai Tomé de Aruanda", descricao: "Trabalhador da fé e da perseverança.", link: "#", tipo: "entidade", id: "pai-tome" },
-  { titulo: "🙏 Pai Antônio de Aruanda", descricao: "Curador das águas e das emoções profundas.", link: "#", tipo: "entidade", id: "pai-antonio" },
-  { titulo: "🙏 Pai Francisco de Aruanda", descricao: "O humilde que ensina a simplicidade.", link: "#", tipo: "entidade", id: "pai-francisco" },
-  { titulo: "🙏 Pai Manuel de Aruanda", descricao: "Protetor das crianças e dos inocentes.", link: "#", tipo: "entidade", id: "pai-manuel" },
-  { titulo: "🙏 Pai Joaquim de Aruanda", descricao: "Orientador dos caminhos da vida.", link: "#", tipo: "entidade", id: "pai-joaquim" },
-  { titulo: "🙏 Pai Sebastião de Aruanda", descricao: "Curador das doenças do corpo e do espírito.", link: "#", tipo: "entidade", id: "pai-sebastiao" },
-  { titulo: "🙏 Pai Gerônimo de Aruanda", descricao: "Libertador das amarras e dos vícios.", link: "#", tipo: "entidade", id: "pai-geronimo" },
-  { titulo: "🙏 Pai Luiz de Aruanda", descricao: "Senhor da misericórdia e do perdão.", link: "#", tipo: "entidade", id: "pai-luiz" },
-  { titulo: "🙏 Pai Carlos de Aruanda", descricao: "Mestre da justiça e da verdade.", link: "#", tipo: "entidade", id: "pai-carlos" },
-  { titulo: "🙏 Pai Miguel de Aruanda", descricao: "Guardião das almas e protetor espiritual.", link: "#", tipo: "entidade", id: "pai-miguel" },
-  { titulo: "🙏 Pai Pedro de Aruanda", descricao: "Mestre da paciência e da calma.", link: "#", tipo: "entidade", id: "pai-pedro" },
-  { titulo: "🙏 Pai André de Aruanda", descricao: "Amigo espiritual, conselheiro das horas difíceis.", link: "#", tipo: "entidade", id: "pai-andre" },
-  
-  // PRETAS-VELHAS (15)
-  { titulo: "🙏 Vovó Maria Conga", descricao: "Mansidão que cura, sabedoria que acolhe.", link: "#", tipo: "entidade", id: "vovo-maria-conga" },
-  { titulo: "🙏 Vovó Cambina", descricao: "Fortaleza que suporta, esperança que renasce.", link: "#", tipo: "entidade", id: "vovo-cambina" },
-  { titulo: "🙏 Vovó Maria Redonda", descricao: "Doçura que cura, alegria que contagia.", link: "#", tipo: "entidade", id: "vovo-maria-redonda" },
-  { titulo: "🙏 Vovó Benedita", descricao: "Benzedeira das dores do corpo e da alma.", link: "#", tipo: "entidade", id: "vovo-benedita" },
-  { titulo: "🙏 Vovó Maria Joaquina", descricao: "Guardiã dos lares e das famílias.", link: "#", tipo: "entidade", id: "vovo-maria-joaquina" },
-  { titulo: "🙏 Vovó Catarina", descricao: "Curandeira das ervas e da simplicidade.", link: "#", tipo: "entidade", id: "vovo-catarina" },
-  { titulo: "🙏 Vovó Rita", descricao: "Fortaleza das mulheres, proteção das mães.", link: "#", tipo: "entidade", id: "vovo-rita" },
-  { titulo: "🙏 Vovó Joana", descricao: "Pacificadora de conflitos, diplomata da família.", link: "#", tipo: "entidade", id: "vovo-joana" },
-  { titulo: "🙏 Vovó Clara", descricao: "Iluminadora dos caminhos, clareza nas decisões.", link: "#", tipo: "entidade", id: "vovo-clara" },
-  { titulo: "🙏 Vovó Beatriz", descricao: "Bem-aventurada das almas que partem.", link: "#", tipo: "entidade", id: "vovo-beatriz" },
-  { titulo: "🙏 Vovó Luzia", descricao: "Luz na matéria, clareza nas pequenas coisas.", link: "#", tipo: "entidade", id: "vovo-luzia" },
-  { titulo: "🙏 Vovó Marta", descricao: "Trabalhadora incansável, prosperidade na simplicidade.", link: "#", tipo: "entidade", id: "vovo-marta" },
-  { titulo: "🙏 Vovó Tereza", descricao: "Mansidão que acalma, palavra que conforta.", link: "#", tipo: "entidade", id: "vovo-tereza" },
-  { titulo: "🙏 Vovó Ana", descricao: "Mãe dos enjeitados, avó dos sem-família.", link: "#", tipo: "entidade", id: "vovo-ana" },
-  { titulo: "🙏 Vovó Sofia", descricao: "Sabedoria que envelhece, experiência que ensina.", link: "#", tipo: "entidade", id: "vovo-sofia" },
-  
-  // CABOCLOS (15)
-  { titulo: "🏹 Caboclo das Sete Flechas", descricao: "Guerreiro da luz, protege com precisão.", link: "#", tipo: "entidade", id: "caboclo-sete-flechas" },
-  { titulo: "🏹 Caboclo Pena Branca", descricao: "Pacificador, sabedoria da simplicidade.", link: "#", tipo: "entidade", id: "caboclo-pena-branca" },
-  { titulo: "🏹 Caboclo Tupinambá", descricao: "Força ancestral, resistência dos que não desistem.", link: "#", tipo: "entidade", id: "caboclo-tupinamba" },
-  { titulo: "🏹 Caboclo Arariboia", descricao: "Força da liderança, proteção do povo.", link: "#", tipo: "entidade", id: "caboclo-arariboia" },
-  { titulo: "🏹 Caboclo Juremeiro", descricao: "Conexão com a Jurema, força das raízes.", link: "#", tipo: "entidade", id: "caboclo-juremeiro" },
-  { titulo: "🏹 Caboclo Guarani", descricao: "Sabedoria dos ventos, liberdade sem fronteiras.", link: "#", tipo: "entidade", id: "caboclo-guarani" },
-  { titulo: "🏹 Caboclo Tupi", descricao: "Força da união, proteção da comunidade.", link: "#", tipo: "entidade", id: "caboclo-tupi" },
-  { titulo: "🏹 Caboclo Aimore", descricao: "Coragem de lutar, força de persistir.", link: "#", tipo: "entidade", id: "caboclo-aimore" },
-  { titulo: "🏹 Caboclo Caeté", descricao: "A mata que cura, a floresta que protege.", link: "#", tipo: "entidade", id: "caboclo-caete" },
-  { titulo: "🏹 Caboclo Tamoio", descricao: "Força da resistência, sabedoria da aliança.", link: "#", tipo: "entidade", id: "caboclo-tamoio" },
-  { titulo: "🏹 Caboclo Goitacá", descricao: "Força da resistência costeira, proteção dos mares.", link: "#", tipo: "entidade", id: "caboclo-goitaca" },
-  { titulo: "🏹 Caboclo Aimbé", descricao: "Sabedoria dos ventos, leveza da alma.", link: "#", tipo: "entidade", id: "caboclo-aimbe" },
-  { titulo: "🏹 Caboclo Carijó", descricao: "Mensageiro da paz, união entre os povos.", link: "#", tipo: "entidade", id: "caboclo-carijo" },
-  { titulo: "🏹 Caboclo Tabajara", descricao: "Força da tradição, resistência cultural.", link: "#", tipo: "entidade", id: "caboclo-tabajara" },
-  { titulo: "🏹 Caboclo Potiguara", descricao: "Senhor das águas doces, proteção dos pescadores.", link: "#", tipo: "entidade", id: "caboclo-potiguara" }
+  {
+    "titulo": "⚡ Diferença entre Zé Pilintra e Exu",
+    "descricao": "Entenda as diferenças entre o Malandro de Luz e os Guardiões da Lei.",
+    "link": "diferenca-ze-pilintra-exu.html"
+  },
+  {
+    "titulo": "📖 E-books",
+    "descricao": "Coleção completa de e-books das linhas e entidades.",
+    "link": "ebooks.html"
+  },
+  {
+    "titulo": "📚 Artigos",
+    "descricao": "Leituras e artigos do portal Seu Zé Pilintra.",
+    "link": "artigos.html"
+  },
+  {
+    "titulo": "🙏 Orações para Seu Zé Pilintra",
+    "descricao": "Orações poderosas para abrir caminhos, amor, dinheiro, saúde e proteção.",
+    "link": "oracao-ze-pilintra-diversos-pedidos.html"
+  },
+  {
+    "titulo": "🛍️ Produtos recomendados",
+    "descricao": "Velas, guias, imagens e itens de fé selecionados.",
+    "link": "produtos.html"
+  },
+  {
+    "titulo": "⚓ Marinheiros",
+    "descricao": "Conheça os Marinheiros do portal: Almirante, Araguaia, Estrela do Mar e mais. Histórias, orações e significados de cada Marinheiro.",
+    "link": "marinheiro/"
+  },
+  {
+    "titulo": "⚡ Zé Pilintra",
+    "descricao": "Zé Pilintra – Seu Zé Pilintra é a personificação da malandragem elevada ao sagrado. Ele não é apenas um espírito da rua, mas um mestre da…",
+    "link": "ze-pilintra/"
+  },
+  {
+    "titulo": "✨ Orixás",
+    "descricao": "Conheça os Orixás do portal: Oxalá, Iemanjá, Ogum, Oxum e mais. Histórias, orações e significados de cada Orixá.",
+    "link": "orixa/"
+  },
+  {
+    "titulo": "🌹 Pombagiras",
+    "descricao": "Conheça as Pombagiras do portal: Maria Padilha, Sete Saias, Maria Mulambo e mais. Histórias, orações e significados de cada Pombagira.",
+    "link": "pombagira/"
+  },
+  {
+    "titulo": "🏹 Caboclas",
+    "descricao": "Conheça as Caboclas do portal: Iracema, Jaci, Araci e mais. Histórias, orações e significados de cada Cabocla.",
+    "link": "cabocla/"
+  },
+  {
+    "titulo": "🏹 Caboclos",
+    "descricao": "Conheça os Caboclos do portal: Pena Branca, Guarani, Arariboia e mais. Histórias, orações e significados de cada Caboclo.",
+    "link": "caboclo/"
+  },
+  {
+    "titulo": "🔥 Exus",
+    "descricao": "Conheça os Exus do portal: Exu Tranca Rua das Almas, Exu Marabô, Exu Caveira e mais. Histórias, orações e significados de cada Exu.",
+    "link": "exu/"
+  },
+  {
+    "titulo": "🙏 Pretas-Velhas",
+    "descricao": "Conheça as Pretas-Velhas do portal: Vovó Ana, Vovó Benedita, Vovó Maria Conga e mais. Histórias, orações e significados.",
+    "link": "preta-velha/"
+  },
+  {
+    "titulo": "🙏 Pretos-Velhos",
+    "descricao": "Conheça os Pretos-Velhos do portal: Pai João, Pai Benedito, Pai José de Aruanda e mais. Histórias, orações e significados.",
+    "link": "preto-velho/"
+  },
+  {
+    "titulo": "🤠 Boiadeiros",
+    "descricao": "Conheça os Boiadeiros do portal: Lampião, Zé da Rua, Velho Chico e mais. Histórias, orações e significados de cada Boiadeiro.",
+    "link": "boiadeiro/"
+  },
+  {
+    "titulo": "🧒 Erês",
+    "descricao": "Conheça os Erês do portal: Ana Beatriz, Pedrinho, Mariazinha e mais. Histórias, orações e significados de cada Erê.",
+    "link": "ere/"
+  },
+  {
+    "titulo": "⚓ Marinheiro Almirante",
+    "descricao": "Marinheiro Almirante é um espírito de liderança nos mares. Ele representa a autoridade espiritual sobre as águas e a capacidade de comand…",
+    "link": "marinheiro/almirante/"
+  },
+  {
+    "titulo": "⚓ Marinheiro Araguaia",
+    "descricao": "Marinheiro Araguaia é um espírito protetor dos rios sagrados do Brasil. Ele representa a força das águas correntes e a conexão com a natu…",
+    "link": "marinheiro/araguaia/"
+  },
+  {
+    "titulo": "⚓ Marinheiro do Mar",
+    "descricao": "Marinheiro do Mar é um espírito protetor das águas doces — rios, lagos, lagoas e nascentes. Ele representa a pureza e a vitalidade das ág…",
+    "link": "marinheiro/do-mar/"
+  },
+  {
+    "titulo": "⚓ Marinheiro Estrela do Mar",
+    "descricao": "Marinheiro Estrela do Mar é um espírito que guia os navegantes através das estrelas. Ele representa a luz que ilumina o caminho nos momen…",
+    "link": "marinheiro/estrela-mar/"
+  },
+  {
+    "titulo": "⚓ Marinheiro João das Ondas",
+    "descricao": "Marinheiro João das Ondas é um espírito protetor dos mares e oceanos. Ele representa a coragem dos navegantes e a proteção divina nas águas.",
+    "link": "marinheiro/joao-ondas/"
+  },
+  {
+    "titulo": "⚓ Marinheiro Mar Calmo",
+    "descricao": "Marinheiro Mar Calmo é um espírito da tranquilidade e da paz. Ele representa a serenidade que vem após as tempestades e a capacidade de a…",
+    "link": "marinheiro/mar-calmo/"
+  },
+  {
+    "titulo": "⚓ Marinheiro Paraíba",
+    "descricao": "Marinheiro Paraíba é um espírito protetor dos pescadores. Ele representa a fartura que vem do mar e a coragem de quem enfrenta as ondas p…",
+    "link": "marinheiro/paraiba/"
+  },
+  {
+    "titulo": "⚓ Marinheiro Sete Mares",
+    "descricao": "Marinheiro Sete Mares é um espírito das águas profundas. Ele representa a sabedoria que vem das profundezas e a capacidade de navegar pel…",
+    "link": "marinheiro/sete-mares/"
+  },
+  {
+    "titulo": "⚓ Marinheiro São Pedro",
+    "descricao": "Marinheiro São Pedro é um espírito amigo dos navegantes. Ele representa a proteção divina nas viagens marítimas e a confiança no destino.",
+    "link": "marinheiro/sao-pedro/"
+  },
+  {
+    "titulo": "⚓ Marinheiro Vento Bom",
+    "descricao": "Marinheiro Vento Bom é um espírito dos ventos favoráveis. Ele representa a energia que impulsiona, a mudança positiva e a sorte nas jorna…",
+    "link": "marinheiro/vento-bom/"
+  },
+  {
+    "titulo": "✨ Ewá",
+    "descricao": "Ewá é a Orixá da clarividência, da beleza, do mistério e da vidência. É irmã de Oxum e Obá, e também esposa de Xangô (em algumas narrativ…",
+    "link": "orixa/ewa/"
+  },
+  {
+    "titulo": "✨ Iansã (Oiá)",
+    "descricao": "Iansã (Oiá) é a senhora dos ventos, das tempestades, dos raios e também das almas dos mortos (Eguns). É uma Orixá guerreira, dona do fogo…",
+    "link": "orixa/iansa/"
+  },
+  {
+    "titulo": "✨ Ibeji",
+    "descricao": "Ibeji são os Orixás gêmeos, representam a infância, a alegria, a fertilidade e a inocência. São muito cultuados pelas crianças e por aque…",
+    "link": "orixa/ibeji/"
+  },
+  {
+    "titulo": "✨ Iemanjá",
+    "descricao": "Iemanjá é a Orixá dos mares, da maternidade, da fertilidade e da proteção familiar. É a mãe de muitos Orixás (Ogum, Oxóssi, Xangô, entre…",
+    "link": "orixa/iemanja/"
+  },
+  {
+    "titulo": "✨ Logunedé",
+    "descricao": "Logunedé é o Orixá jovem, filho de Oxóssi e Oxum. É a força da fartura, da esperança e da flexibilidade. Vive metade do ano na terra (caç…",
+    "link": "orixa/logunede/"
+  },
+  {
+    "titulo": "✨ Nanã",
+    "descricao": "Nanã é a Orixá das águas paradas (lama, pântanos), da morte, do renascimento e da sabedoria ancestral. É uma das mais antigas, mãe de Oba…",
+    "link": "orixa/nana/"
+  },
+  {
+    "titulo": "✨ Obaluaê (Omulu)",
+    "descricao": "Obaluaê (Omulu) é o Orixá das doenças, da cura, da transformação e da morte. É filho de Nanã e Iemanjá (em algumas versões).",
+    "link": "orixa/obaluae/"
+  },
+  {
+    "titulo": "✨ Obá",
+    "descricao": "Obá é a Orixá guerreira, esposa de Xangô e irmã de Oxum. Representa a força feminina, a luta por respeito e a proteção das águas revoltas.",
+    "link": "orixa/oba/"
+  },
+  {
+    "titulo": "✨ Ogum",
+    "descricao": "Ogum é o Orixá da guerra, da tecnologia, do trabalho, do ferro e das estradas. É um grande guerreiro, mas também é quem abre caminhos, po…",
+    "link": "orixa/ogum/"
+  },
+  {
+    "titulo": "✨ Oiá (Iansã)",
+    "descricao": "Oiá é o mesmo que Iansã, senhora dos ventos, das tempestades e das almas dos mortos. Esta variação de nome é muito comum nas tradições do…",
+    "link": "orixa/oia/"
+  },
+  {
+    "titulo": "✨ Ossain",
+    "descricao": "Ossain é o Orixá das folhas sagradas, da cura, da alquimia vegetal e dos segredos medicinais. É um sábio que vive na floresta e conhece t…",
+    "link": "orixa/ossain/"
+  },
+  {
+    "titulo": "✨ Oxalá",
+    "descricao": "Oxalá é o mais respeitado dos Orixás, associado à criação do mundo, à paz, à pureza e à sabedoria. É o pai de todos os Orixás e dos seres…",
+    "link": "orixa/oxala/"
+  },
+  {
+    "titulo": "✨ Oxum",
+    "descricao": "Oxum é a Orixá das águas doces (rios, cachoeiras), do amor, da beleza, da riqueza e da prosperidade. É a grande esposa de Xangô e uma das…",
+    "link": "orixa/oxum/"
+  },
+  {
+    "titulo": "✨ Oxumaré",
+    "descricao": "Oxumaré é o Orixá do arco-íris, da riqueza, da renovação e da continuidade. É filho de Nanã, irmão de Obaluaê. Tem uma forte ligação com…",
+    "link": "orixa/oxumare/"
+  },
+  {
+    "titulo": "✨ Oxóssi",
+    "descricao": "Oxóssi é o Orixá da caça, da fartura, das florestas e da alimentação. É um rei que vive na floresta, senhor da sabedoria e da riqueza, po…",
+    "link": "orixa/oxossi/"
+  },
+  {
+    "titulo": "✨ Xangô",
+    "descricao": "Xangô é o Orixá da justiça, dos raios, do fogo e do trovão. É um rei poderoso, senhor dos palácios e da ordem. Não tolera mentiras e age…",
+    "link": "orixa/xango/"
+  },
+  {
+    "titulo": "🌹 Pombogira 7 Cravos",
+    "descricao": "Pombogira 7 Cravos – A Pombogira 7 Cravos é a senhora da fortuna, do magnetismo pessoal e do sucesso nos negócios. Sua energia está ligad…",
+    "link": "pombagira/7-cravos/"
+  },
+  {
+    "titulo": "🌹 Pombogira Cigana",
+    "descricao": "Pombogira Cigana – A Pombogira Cigana é a personificação da liberdade, da alegria e da maestria sobre o destino. Diferente de outras fala…",
+    "link": "pombagira/cigana/"
+  },
+  {
+    "titulo": "🌹 Pombogira Cigana das Almas",
+    "descricao": "Pombogira Cigana das Almas – A Pombogira Cigana das Almas é uma das entidades mais místicas e singulares do plano astral. Ela une a alegr…",
+    "link": "pombagira/cigana-das-almas/"
+  },
+  {
+    "titulo": "🌹 Pombogira da Figueira",
+    "descricao": "Pombogira da Figueira – A Pombogira da Figueira é uma das guardiãs mais antigas e sábias do plano espiritual. Sua energia está profundame…",
+    "link": "pombagira/figueira/"
+  },
+  {
+    "titulo": "🌹 Pombogira Dama da Noite",
+    "descricao": "Pombogira Dama da Noite – A Pombogira Dama da Noite é a personificação da elegância, do mistério profundo e do poder feminino que floresc…",
+    "link": "pombagira/dama-da-noite/"
+  },
+  {
+    "titulo": "🌹 Pombogira das Almas",
+    "descricao": "Pombogira das Almas – A Pombogira das Almas é uma entidade de luz que atua nas camadas intermediárias do plano astral, sendo a grande soc…",
+    "link": "pombagira/das-almas/"
+  },
+  {
+    "titulo": "🌹 Pombogira do Cemitério",
+    "descricao": "Pombogira do Cemitério – A Pombogira do Cemitério é uma das guardiãs mais sérias e profundas de toda a falange. Ela exerce sua autoridade…",
+    "link": "pombagira/do-cemiterio/"
+  },
+  {
+    "titulo": "🌹 Pombogira Maria Mulambo",
+    "descricao": "Pombogira Maria Mulambo – Maria Mulambo é a prova viva de que a nobreza não reside nas roupas que se veste, mas na força indomável da alm…",
+    "link": "pombagira/maria-mulambo/"
+  },
+  {
+    "titulo": "🌹 Pombogira Maria Padilha",
+    "descricao": "Pombogira Maria Padilha – 🌹 Quem é Maria Padilha? Com rosas e espadas eu abro seus caminhos. Mulher que chora por homem não merece minhas…",
+    "link": "pombagira/maria-padilha/"
+  },
+  {
+    "titulo": "🌹 Pombogira Maria Quitéria",
+    "descricao": "Pombogira Maria Quitéria – A Pombogira Maria Quitéria é uma das guardiãs mais respeitadas por sua força de comando e sua postura inabaláv…",
+    "link": "pombagira/maria-quiteria/"
+  },
+  {
+    "titulo": "🌹 Pombogira Menina",
+    "descricao": "Pombogira Menina – A Pombogira Menina é uma entidade vibrante, rápida e detentora de uma sabedoria que desafia sua aparência jovial. Ela…",
+    "link": "pombagira/menina/"
+  },
+  {
+    "titulo": "🌹 Pombogira Navalha",
+    "descricao": "Pombogira Navalha – A Pombogira Navalha é uma entidade que vibra na frequência da rua, da malandragem e da proteção direta. Sua energia é…",
+    "link": "pombagira/navalha/"
+  },
+  {
+    "titulo": "🌹 Pombogira Rosa Caveira",
+    "descricao": "Pombogira Rosa Caveira – A Pombogira Rosa Caveira é uma das entidades mais singulares e respeitadas dentro da falange das Caveiras. Ela r…",
+    "link": "pombagira/rosa-caveira/"
+  },
+  {
+    "titulo": "🌹 Pombogira Rosa Vermelha",
+    "descricao": "Pombogira Rosa Vermelha – Rosa Vermelha rege a paixão, o sexo, a atração. Ela ajuda a trazer amores ardentes e reacender chamas apagadas.",
+    "link": "pombagira/rosa-vermelha/"
+  },
+  {
+    "titulo": "🌹 Pombogira Sete Saias",
+    "descricao": "Pombogira Sete Saias – Sete Saias dança com os sete ventos e traz transformação. Ela representa os ciclos da vida da mulher.",
+    "link": "pombagira/sete-saias/"
+  },
+  {
+    "titulo": "🏹 Cabocla Araci",
+    "descricao": "Cabocla Araci é a aurora — o sol nascente. Seu nome significa \"aurora\" em tupi. Ela representa o recomeço, a esperança renovada, a força…",
+    "link": "cabocla/aracy/"
+  },
+  {
+    "titulo": "🏹 Cabocla Cacica",
+    "descricao": "Cabocla Cacica é a soberana. Ela não pede — ela decide. Representa o poder feminino de tomar decisões, de liderar, de comandar sua própri…",
+    "link": "cabocla/cacica/"
+  },
+  {
+    "titulo": "🏹 Cabocla Cataguases",
+    "descricao": "Cabocla Cataguases é a guardiã das águas correntes — rios, riachos, cachoeiras. Seu nome vem de uma tribo que habitava às margens do rio…",
+    "link": "cabocla/cataguases/"
+  },
+  {
+    "titulo": "🏹 Cabocla da Mata",
+    "descricao": "Cabocla da Mata é a guardiã da floresta em sua totalidade. Ela protege todos os seres da mata — plantas, animais, rios, nascentes.",
+    "link": "cabocla/da-mata/"
+  },
+  {
+    "titulo": "🏹 Cabocla Flecheira",
+    "descricao": "Cabocla Flecheira é a guerreira da precisão. Ela representa a força feminina em ação — ágil, certeira, poderosa. Ajuda mulheres a desenvo…",
+    "link": "cabocla/flecheira/"
+  },
+  {
+    "titulo": "🏹 Cabocla Icamiaba",
+    "descricao": "Cabocla Icamiaba é a guerreira das amazonas — mulheres que viviam sem homens, guerreavam sozinhas, criavam suas filhas com força e indepe…",
+    "link": "cabocla/icamiaba/"
+  },
+  {
+    "titulo": "🏹 Cabocla Iracema",
+    "descricao": "Cabocla Iracema é a guardiã das abelhas e do mel. Seu nome significa \"mãe do mel\" em tupi. Ela representa a doçura que não é fraqueza, e…",
+    "link": "cabocla/iracema/"
+  },
+  {
+    "titulo": "🏹 Cabocla Jaci",
+    "descricao": "Cabocla Jaci é a guardiã da lua e dos ciclos femininos. Seu nome significa \"lua\" em tupi. Ela ensina que não há vergonha em sangrar, em p…",
+    "link": "cabocla/jaci/"
+  },
+  {
+    "titulo": "🏹 Cabocla Jandira",
+    "descricao": "Cabocla Jandira é a mensageira dos ventos. Seu nome significa \"mensageira\" em tupi. Ela representa o poder da comunicação — tanto falar q…",
+    "link": "cabocla/jandira/"
+  },
+  {
+    "titulo": "🏹 Cabocla Jurema",
+    "descricao": "Cabocla Jurema é a guardiã da Jurema Sagrada, a árvore que dá visão espiritual, força e cura. Sua energia é aterradora, serena e profunda…",
+    "link": "cabocla/jurema/"
+  },
+  {
+    "titulo": "🏹 Cabocla Moema",
+    "descricao": "Cabocla Moema é a guerreira da palavra doce. Seu nome significa \"doce\" ou \"macia\" em tupi. Ela não luta com flechas — luta com palavras,…",
+    "link": "cabocla/moema/"
+  },
+  {
+    "titulo": "🏹 Cabocla Potira",
+    "descricao": "Cabocla Potira é a guerreira da resiliência. Seu nome significa \"flor\" em tupi. Ela representa a mulher que floresce onde ninguém espera,…",
+    "link": "cabocla/potira/"
+  },
+  {
+    "titulo": "🏹 Cabocla Tainá",
+    "descricao": "Cabocla Tainá é a estrela-guia. Seu nome significa \"estrela\" em tupi. Ela representa a luz que brilha na escuridão — a esperança para que…",
+    "link": "cabocla/taina/"
+  },
+  {
+    "titulo": "🏹 Cabocla Tupã",
+    "descricao": "Cabocla Tupã é a guerreira dos elementos. Associada aos raios, trovões e tempestades, ela representa a força da natureza em sua forma mai…",
+    "link": "cabocla/tupa/"
+  },
+  {
+    "titulo": "🏹 Cabocla Uba",
+    "descricao": "Cabocla Uba é a líder guerreira. Seu nome significa \"flecha\" em tupi — a flecha que guia. Ela representa a liderança feminina, a mulher q…",
+    "link": "cabocla/uba/"
+  },
+  {
+    "titulo": "🏹 Caboclo Aimbé",
+    "descricao": "Caboclo Aimbé é o espírito da flexibilidade e da adaptação. Ele ensina que rigidez quebra, flexibilidade resiste. Como o vento que muda d…",
+    "link": "caboclo/aimbe/"
+  },
+  {
+    "titulo": "🏹 Caboclo Aimore",
+    "descricao": "Caboclo Aimore é o espírito da coragem inabalável. Seu nome significa \"os bravos\" — e ele representa a bravura de quem enfrenta desafios…",
+    "link": "caboclo/aimore/"
+  },
+  {
+    "titulo": "🏹 Caboclo Arariboia",
+    "descricao": "Caboclo Arariboia é o espírito guerreiro que atua na liderança espiritual. Ele ajuda pessoas em posições de comando — líderes, gestores,…",
+    "link": "caboclo/arariboia/"
+  },
+  {
+    "titulo": "🏹 Caboclo Caeté",
+    "descricao": "Caboclo Caeté é o guardião das matas e curador por meio da natureza. Ele conhece os segredos de cada planta, cada animal, cada elemento d…",
+    "link": "caboclo/caete/"
+  },
+  {
+    "titulo": "🏹 Caboclo Carijó",
+    "descricao": "Caboclo Carijó é o espírito da paz universal e da união entre diferentes povos, raças e crenças. Ele ensina que o ódio é aprendido, mas a…",
+    "link": "caboclo/carijo/"
+  },
+  {
+    "titulo": "🏹 Caboclo das Sete Flechas",
+    "descricao": "O Caboclo das Sete Flechas é um dos guerreiros espirituais mais respeitados da Umbanda. Ele representa a força da natureza, a precisão do…",
+    "link": "caboclo/sete-flechas/"
+  },
+  {
+    "titulo": "🏹 Caboclo Goitacá",
+    "descricao": "Caboclo Goitacá é o espírito da resistência costeira. Originário das tribos que habitavam o litoral brasileiro, ele é o protetor das prai…",
+    "link": "caboclo/goitaca/"
+  },
+  {
+    "titulo": "🏹 Caboclo Guarani",
+    "descricao": "Caboclo Guarani é o espírito da liberdade. Ele representa a força do povo Guarani, que resistiu durante séculos sem perder sua essência.",
+    "link": "caboclo/guarani/"
+  },
+  {
+    "titulo": "🏹 Caboclo Juremeiro",
+    "descricao": "Caboclo Juremeiro é o guardião da Jurema Sagrada, a árvore que dá força, cura e visão espiritual. Ele é a conexão com as raízes — literal…",
+    "link": "caboclo/juremeiro/"
+  },
+  {
+    "titulo": "🏹 Caboclo Pena Branca",
+    "descricao": "O Caboclo Pena Branca é o guerreiro pacificador. Ele tem a força de quem sabe lutar, mas prefere curar suas feridas. É conhecido por sua…",
+    "link": "caboclo/pena-branca/"
+  },
+  {
+    "titulo": "🏹 Caboclo Potiguara",
+    "descricao": "Caboclo Potiguara é o espírito das águas doces. Originário das tribos litorâneas, ele é o protetor dos pescadores de rios, lagos e lagoas.",
+    "link": "caboclo/potiguara/"
+  },
+  {
+    "titulo": "🏹 Caboclo Tabajara",
+    "descricao": "Caboclo Tabajara é o espírito da tradição e da memória ancestral. Ele ensina que lembrar de onde viemos não é ficar preso ao passado — é…",
+    "link": "caboclo/tabajara/"
+  },
+  {
+    "titulo": "🏹 Caboclo Tamoio",
+    "descricao": "Caboclo Tamoio é o espírito das alianças estratégicas. Ele ensina que ninguém vence sozinho — até o guerreiro mais forte precisa de aliados.",
+    "link": "caboclo/tamoio/"
+  },
+  {
+    "titulo": "🏹 Caboclo Tupi",
+    "descricao": "Caboclo Tupi é o espírito da união comunitária. Ele representa a força do coletivo, do trabalho em equipe, da ajuda mútua.",
+    "link": "caboclo/tupi/"
+  },
+  {
+    "titulo": "🏹 Caboclo Tupinambá",
+    "descricao": "O Caboclo Tupinambá representa a força ancestral dos povos originários que resistiram à colonização. Ele é o guerreiro da resistência, da…",
+    "link": "caboclo/tupinamba/"
+  },
+  {
+    "titulo": "🔥 Exu Brasa",
+    "descricao": "Exu Brasa – Exu Brasa é uma entidade de vibração intensamente ligada ao elemento fogo e à energia da transmutação instantânea. No Portal…",
+    "link": "exu/brasa/"
+  },
+  {
+    "titulo": "🔥 Exu Capa Preta",
+    "descricao": "Exu Capa Preta – Exu Capa Preta é uma das entidades mais enigmáticas e respeitadas dentro da hierarquia da Quimbanda. Ele é o senhor do o…",
+    "link": "exu/capa-preta/"
+  },
+  {
+    "titulo": "🔥 Exu Caveira",
+    "descricao": "Exu Caveira – Exu Caveira é o regente absoluto dos cemitérios e o guardião da transição entre a vida e a morte. Sua aparência esquelética…",
+    "link": "exu/caveira/"
+  },
+  {
+    "titulo": "🔥 Exu do Lodo",
+    "descricao": "Exu do Lodo – Exu do Lodo é uma das entidades mais complexas e poderosas quando se trata de limpeza espiritual pesada. Sua energia está l…",
+    "link": "exu/do-lodo/"
+  },
+  {
+    "titulo": "🔥 Exu Gira Mundo",
+    "descricao": "Exu Gira Mundo – Exu Gira Mundo é a entidade que rege o movimento incessante da vida e do universo. Como seu próprio nome indica, ele é o…",
+    "link": "exu/gira-mundo/"
+  },
+  {
+    "titulo": "🔥 Exu Marabô",
+    "descricao": "Exu Marabô – Exu Marabô é um dos guardiões mais respeitados e imponentes da linha de frente. Sua energia é densa, aristocrática e profund…",
+    "link": "exu/marabo/"
+  },
+  {
+    "titulo": "🔥 Exu Meia-Noite",
+    "descricao": "Exu Meia-Noite – Exu Meia-Noite é o guardião do momento sagrado em que um dia termina e outro começa. Ele domina o mistério da \"hora mort…",
+    "link": "exu/meia-noite/"
+  },
+  {
+    "titulo": "🔥 Exu Morcego",
+    "descricao": "Exu Morcego – Exu Morcego é uma entidade de vibração única, pertencente à linha das almas e com forte atuação no elemento ar e nas sombra…",
+    "link": "exu/morcego/"
+  },
+  {
+    "titulo": "🔥 Exu Pimenta",
+    "descricao": "Exu Pimenta – Exu Pimenta é uma entidade de vibração vibrante e incisiva, mestre no uso das energias que servem para repelir ataques espi…",
+    "link": "exu/pimenta/"
+  },
+  {
+    "titulo": "🔥 Exu Pingue-Fogo",
+    "descricao": "Exu Pingue-Fogo – Exu Pingue-Fogo é a entidade da rapidez e da prontidão. Sua energia é comparada à faísca que inicia a combustão: ele ag…",
+    "link": "exu/pingue-fogo/"
+  },
+  {
+    "titulo": "🔥 Exu Sete Encruzilhadas",
+    "descricao": "Exu Sete Encruzilhadas – O Exu Sete Encruzilhadas é uma das entidades de maior hierarquia e comando dentro da linhagem de Exu. Como o pró…",
+    "link": "exu/sete-encruzilhadas/"
+  },
+  {
+    "titulo": "🔥 Exu Sete Facas",
+    "descricao": "Exu Sete Facas – Exu Sete Facas é o executor da justiça rápida e o senhor do corte preciso. Ele domina o mistério das lâminas, que no pla…",
+    "link": "exu/7-facas/"
+  },
+  {
+    "titulo": "🔥 Exu Tiriri",
+    "descricao": "Exu Tiriri – Exu Tiriri é um dos guardiões mais dinâmicos e vibrantes da linha de frente da Quimbanda. Conhecido por sua inteligência agu…",
+    "link": "exu/tiriri/"
+  },
+  {
+    "titulo": "🔥 Exu Tranca Rua das Almas",
+    "descricao": "Exu Tranca Rua das Almas – Exu Tranca Rua das Almas não é um bloqueador de caminhos por capricho, mas o engenheiro da ordem espiritual. S…",
+    "link": "exu/tranca-rua/"
+  },
+  {
+    "titulo": "🔥 Exu Veludo",
+    "descricao": "Exu Veludo – Exu Veludo é uma das entidades mais sofisticadas e refinadas da Quimbanda. Sua energia é associada à nobreza e ao conhecimen…",
+    "link": "exu/veludo/"
+  },
+  {
+    "titulo": "🙏 Pai André de Aruanda",
+    "descricao": "Pai André de Aruanda é o Preto-Velho da amizade espiritual. Ele não vem como um sábio antigo, mas como um amigo que senta ao seu lado, ou…",
+    "link": "preto-velho/pai-andre/"
+  },
+  {
+    "titulo": "🙏 Pai Antônio de Aruanda",
+    "descricao": "Pai Antônio de Aruanda é o Preto-Velho das águas. Ele trabalha com a energia líquida das emoções — choro, mágoa, tristeza profunda, mas t…",
+    "link": "preto-velho/pai-antonio/"
+  },
+  {
+    "titulo": "🙏 Pai Benedito de Aruanda",
+    "descricao": "Pai Benedito de Aruanda é um Preto-Velho conhecido por sua doçura e sua paciência infinita. Ele é o curador das dores emocionais, especia…",
+    "link": "preto-velho/pai-benedito/"
+  },
+  {
+    "titulo": "🙏 Pai Carlos de Aruanda",
+    "descricao": "Pai Carlos de Aruanda é o Preto-Velho da justiça espiritual. Ele atua em causas trabalhistas, judiciais, em situações onde a pessoa se se…",
+    "link": "preto-velho/pai-carlos/"
+  },
+  {
+    "titulo": "🙏 Pai Francisco de Aruanda",
+    "descricao": "Pai Francisco de Aruanda é o Preto-Velho da simplicidade. Ele ensina que a felicidade não está nas coisas que se compra, mas nas que se v…",
+    "link": "preto-velho/pai-francisco/"
+  },
+  {
+    "titulo": "🙏 Pai Gerônimo de Aruanda",
+    "descricao": "Pai Gerônimo de Aruanda é o Preto-Velho que atua na libertação de vícios e amarras espirituais. Ele ajuda pessoas presas a álcool, drogas…",
+    "link": "preto-velho/pai-geronimo/"
+  },
+  {
+    "titulo": "🙏 Pai Joaquim de Aruanda",
+    "descricao": "Pai Joaquim de Aruanda é o Preto-Velho orientador. Ele não resolve os problemas do consulente — ele ensina a resolver. Sua sabedoria é pr…",
+    "link": "preto-velho/pai-joaquim/"
+  },
+  {
+    "titulo": "🙏 Pai José de Aruanda",
+    "descricao": "Pai José de Aruanda é o Preto-Velho especialista em questões familiares. Ele é conhecido como o conselheiro da paz, aquele que resolve co…",
+    "link": "preto-velho/pai-jose/"
+  },
+  {
+    "titulo": "🙏 Pai João de Aruanda",
+    "descricao": "Pai João de Aruanda é um dos Pretos-Velhos mais respeitados e queridos na Umbanda. Sua energia é mansa, acolhedora e profundamente curativa.",
+    "link": "preto-velho/pai-joao/"
+  },
+  {
+    "titulo": "🙏 Pai Luiz de Aruanda",
+    "descricao": "Pai Luiz de Aruanda é o Preto-Velho da misericórdia. Ele ensina que o perdão não é para o outro — é para si mesmo. Quem guarda mágoa adoe…",
+    "link": "preto-velho/pai-luiz/"
+  },
+  {
+    "titulo": "🙏 Pai Manuel de Aruanda",
+    "descricao": "Pai Manuel de Aruanda é o Preto-Velho protetor das crianças. Ele tem um amor enorme pelos pequenos, especialmente aqueles que sofrem: aba…",
+    "link": "preto-velho/pai-manuel/"
+  },
+  {
+    "titulo": "🙏 Pai Miguel de Aruanda",
+    "descricao": "Pai Miguel de Aruanda é o Preto-Velho guardião das almas. Ele atua como protetor espiritual, especialmente em momentos de desespero, depr…",
+    "link": "preto-velho/pai-miguel/"
+  },
+  {
+    "titulo": "🙏 Pai Pedro de Aruanda",
+    "descricao": "Pai Pedro de Aruanda é o Preto-Velho da paciência. Ele atua com pessoas ansiosas, impacientes, que sofrem por antecipação.",
+    "link": "preto-velho/pai-pedro/"
+  },
+  {
+    "titulo": "🙏 Pai Sebastião de Aruanda",
+    "descricao": "Pai Sebastião de Aruanda é o Preto-Velho curandeiro. Especialista em doenças do corpo e do espírito, ele conhece o poder de cada erva, de…",
+    "link": "preto-velho/pai-sebastiao/"
+  },
+  {
+    "titulo": "🙏 Pai Tomé de Aruanda",
+    "descricao": "Pai Tomé de Aruanda é o Preto-Velho da perseverança. Ele ensina que não desistir é o maior ato de fé. Sua energia é de quem trabalhou a v…",
+    "link": "preto-velho/pai-tome/"
+  },
+  {
+    "titulo": "🙏 Vovó Ana de Aruanda",
+    "descricao": "Vovó Ana é a Preta-Velha dos órfãos, abandonados, pessoas sem família. Ela acolhe quem não tem pai, não tem mãe, se sente sozinho no mundo.",
+    "link": "preta-velha/vovo-ana/"
+  },
+  {
+    "titulo": "🙏 Vovó Beatriz de Aruanda",
+    "descricao": "Vovó Beatriz é a Preta-Velha que acolhe as almas no momento da passagem. Ela atua em hospitais, asilos e lares, amparando os que estão pa…",
+    "link": "preta-velha/vovo-beatriz/"
+  },
+  {
+    "titulo": "🙏 Vovó Benedita de Aruanda",
+    "descricao": "Vovó Benedita é a Preta-Velha benzedeira. Sua especialidade são as curas físicas e espirituais através de rezas, bençãos e passes.",
+    "link": "preta-velha/vovo-benedita/"
+  },
+  {
+    "titulo": "🙏 Vovó Cambina de Aruanda",
+    "descricao": "Vovó Cambina é conhecida por sua força e resiliência. Seu nome vem de \"cambiar\" (andar mancando), pois, na velhice, andava com dificuldad…",
+    "link": "preta-velha/vovo-cambina/"
+  },
+  {
+    "titulo": "🙏 Vovó Catarina de Aruanda",
+    "descricao": "Vovó Catarina é a Preta-Velha das ervas e das plantas medicinais. Ela conhece o poder curativo de cada folha, cada raiz, cada flor.",
+    "link": "preta-velha/vovo-catarina/"
+  },
+  {
+    "titulo": "🙏 Vovó Clara de Aruanda",
+    "descricao": "Vovó Clara é a Preta-Velha da luz. Ela ajuda pessoas confusas, indecisas, perdidas, que não sabem qual caminho seguir. Sua energia é ilum…",
+    "link": "preta-velha/vovo-clara/"
+  },
+  {
+    "titulo": "🙏 Vovó Joana de Aruanda",
+    "descricao": "Vovó Joana é a Preta-Velha pacificadora. Especialista em resolver brigas entre irmãos, pais e filhos, cônjuges. Sua energia é diplomática…",
+    "link": "preta-velha/vovo-joana/"
+  },
+  {
+    "titulo": "🙏 Vovó Luzia de Aruanda",
+    "descricao": "Vovó Luzia é a Preta-Velha das pequenas clarezas. Ela ajuda pessoas que estão presas na negatividade, no pessimismo, na dificuldade de ve…",
+    "link": "preta-velha/vovo-luzia/"
+  },
+  {
+    "titulo": "🙏 Vovó Maria Conga de Aruanda",
+    "descricao": "Vovó Maria Conga é uma das Pretas-Velhas mais queridas e respeitadas na Umbanda. Ela representa a sabedoria feminina, a doçura materna e…",
+    "link": "preta-velha/vovo-maria-conga/"
+  },
+  {
+    "titulo": "🙏 Vovó Maria Joaquina de Aruanda",
+    "descricao": "Vovó Maria Joaquina é a Preta-Velha guardiã dos lares. Sua especialidade é proteger o ambiente doméstico, harmonizar as relações familiar…",
+    "link": "preta-velha/vovo-maria-joaquina/"
+  },
+  {
+    "titulo": "🙏 Vovó Maria Redonda de Aruanda",
+    "descricao": "Vovó Maria Redonda é a Preta-Velha da doçura e da alegria. Redonda não é só o corpo, mas a alma — cheia de luz, de amor, de doces e abraços.",
+    "link": "preta-velha/vovo-maria-redonda/"
+  },
+  {
+    "titulo": "🙏 Vovó Marta de Aruanda",
+    "descricao": "Vovó Marta é a Preta-Velha da prosperidade pela simplicidade. Ela ensina que ninguém fica rico do dia para a noite, mas com trabalho cont…",
+    "link": "preta-velha/vovo-marta/"
+  },
+  {
+    "titulo": "🙏 Vovó Rita de Aruanda",
+    "descricao": "Vovó Rita é a Preta-Velha protetora das mulheres, especialmente das mães solo, das que criam filhos sozinhas, das que sofrem violência do…",
+    "link": "preta-velha/vovo-rita/"
+  },
+  {
+    "titulo": "🙏 Vovó Sofia de Aruanda",
+    "descricao": "Vovó Sofia é a Preta-Velha da sabedoria acumulada. Ela não apenas sabe — ela viveu. Cada ruga em seu rosto é uma lição aprendida na prática.",
+    "link": "preta-velha/vovo-sofia/"
+  },
+  {
+    "titulo": "🙏 Vovó Tereza de Aruanda",
+    "descricao": "Vovó Tereza é a Preta-Velha da escuta ativa. Ela não fala muito — ela ouve. E, para quem precisa desabafar, não há coisa mais valiosa do…",
+    "link": "preta-velha/vovo-tereza/"
+  },
+  {
+    "titulo": "🤠 Boiadeiro Caboco",
+    "descricao": "Boiadeiro Caboco é um espírito guerreiro da terra. Ele representa a força da natureza, a resistência e a sabedoria ancestral.",
+    "link": "boiadeiro/caboco/"
+  },
+  {
+    "titulo": "🤠 Boiadeiro Joaquim",
+    "descricao": "Boiadeiro Joaquim é um espírito protetor dos animais do campo. Ele representa o amor e o respeito pelos seres vivos, especialmente os que…",
+    "link": "boiadeiro/joaquim/"
+  },
+  {
+    "titulo": "🤠 Boiadeiro Lampião",
+    "descricao": "Boiadeiro Lampião é um espírito guerreiro que atua nas estradas do sertão. Ele representa a coragem, a justiça e a proteção dos viajantes.",
+    "link": "boiadeiro/lampiao/"
+  },
+  {
+    "titulo": "🤠 Boiadeiro Meia-Noite",
+    "descricao": "Boiadeiro Meia-Noite é um espírito que atua nas horas mais escuras da noite. Ele representa a proteção dos viajantes noturnos e a seguran…",
+    "link": "boiadeiro/meia-noite/"
+  },
+  {
+    "titulo": "🤠 Boiadeiro Miguel",
+    "descricao": "Boiadeiro Miguel é um espírito mensageiro da fé. Ele representa a esperança e a confiança na jornada da vida. Atua ajudando pessoas que e…",
+    "link": "boiadeiro/miguel/"
+  },
+  {
+    "titulo": "🤠 Boiadeiro Sebastião",
+    "descricao": "Boiadeiro Sebastião é um espírito curandeiro das dores físicas. Ele representa a cura através da simplicidade e das coisas da terra.",
+    "link": "boiadeiro/sebastiao/"
+  },
+  {
+    "titulo": "🤠 Boiadeiro Sete Estradas",
+    "descricao": "Boiadeiro Sete Estradas é um espírito que atua nas encruzilhadas do sertão. Ele representa a sabedoria das escolhas e a abertura de camin…",
+    "link": "boiadeiro/sete-estradas/"
+  },
+  {
+    "titulo": "🤠 Boiadeiro Tião",
+    "descricao": "Boiadeiro Tião é um espírito protetor dos trabalhadores do campo. Ele representa o trabalho árduo, a perseverança e a fartura que vem da…",
+    "link": "boiadeiro/tiao/"
+  },
+  {
+    "titulo": "🤠 Boiadeiro Velho Chico",
+    "descricao": "Boiadeiro Velho Chico é um espírito ligado ao Rio São Francisco e às águas do sertão. Ele representa a abundância, a fertilidade e a prot…",
+    "link": "boiadeiro/velho-chico/"
+  },
+  {
+    "titulo": "🤠 Boiadeiro Zé da Rua",
+    "descricao": "Boiadeiro Zé da Rua é um espírito protetor dos viajantes solitários. Ele representa a companhia divina para quem anda sozinho pelas estra…",
+    "link": "boiadeiro/ze-rua/"
+  },
+  {
+    "titulo": "🧒 Erê Ana Beatriz",
+    "descricao": "Erê Ana Beatriz é uma criança muito especial, ligada aos sonhos e à imaginação. Ela representa a capacidade de sonhar e realizar, de acre…",
+    "link": "ere/ana-beatriz/"
+  },
+  {
+    "titulo": "🧒 Erê Antônio",
+    "descricao": "Erê Antônio é uma criança muito brincalhona e amigável. Ele representa a amizade, a lealdade e a alegria de compartilhar a vida com os ou…",
+    "link": "ere/antonio/"
+  },
+  {
+    "titulo": "🧒 Erê Carlos",
+    "descricao": "Erê Carlos é uma criança persistente e determinada. Ele representa a força de vontade e a capacidade de recomeçar após as quedas.",
+    "link": "ere/carlos/"
+  },
+  {
+    "titulo": "🧒 Erê Francisco",
+    "descricao": "Erê Francisco é uma criança muito ligada aos animais e à natureza. Ele representa a proteção dos animais, o amor incondicional e o respei…",
+    "link": "ere/francisco/"
+  },
+  {
+    "titulo": "🧒 Erê Joana",
+    "descricao": "Erê Joana é uma criança muito bondosa e carinhosa. Ela representa o amor incondicional, o afeto e a compaixão. Atua ajudando pessoas soli…",
+    "link": "ere/joana/"
+  },
+  {
+    "titulo": "🧒 Erê Joãozinho",
+    "descricao": "Erê Joãozinho é uma criança muito amada na Umbanda. Ele representa a pureza, a alegria e a cura através do riso e da brincadeira.",
+    "link": "ere/joaozinho/"
+  },
+  {
+    "titulo": "🧒 Erê Luizinho",
+    "descricao": "Erê Luizinho é uma criança muito alegre e brincalhona. Ele representa a capacidade de encontrar alegria nas pequenas coisas e de contagia…",
+    "link": "ere/luizinho/"
+  },
+  {
+    "titulo": "🧒 Erê Maria",
+    "descricao": "Erê Maria é uma criança muito calma e pacífica. Ela representa a harmonia, a tranquilidade e a paz interior. Atua ajudando pessoas ansios…",
+    "link": "ere/maria/"
+  },
+  {
+    "titulo": "🧒 Erê Mariazinha",
+    "descricao": "Erê Mariazinha é uma criança muito doce e acolhedora. Ela representa o amor incondicional, o carinho e a pureza do coração infantil.",
+    "link": "ere/mariazinha/"
+  },
+  {
+    "titulo": "🧒 Erê Pedrinho",
+    "descricao": "Erê Pedrinho é uma criança muito ativa e brincalhona. Ele representa a liberdade, a leveza e a alegria de viver. Atua ajudando pessoas qu…",
+    "link": "ere/pedrinho/"
+  }
 ];
 
+  function normalizarBusca(t) {
+    return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+  }
+
   function realizarBusca() {
-    const termo = searchInput.value.toLowerCase().trim();
-    
+    const termo = normalizarBusca(searchInput.value);
     if (termo === '') {
       searchResults.style.display = 'none';
       return;
     }
-    
-    const resultados = conteudosBusca.filter(item => 
-      item.titulo.toLowerCase().includes(termo) || 
-      item.descricao.toLowerCase().includes(termo)
-    );
-    
+    const palavras = termo.split(/\s+/);
+    const resultados = conteudosBusca.filter(item => {
+      const texto = normalizarBusca(item.titulo + ' ' + item.descricao);
+      return palavras.every(p => texto.includes(p));
+    });
     if (resultados.length === 0) {
-      resultsList.innerHTML = '<div style="color: white;">Nenhum resultado encontrado para "' + termo + '". Tente outra palavra.</div>';
+      resultsList.innerHTML = '<div style="color: white;">Nenhum resultado encontrado para "' + searchInput.value.trim() + '". Tente outra palavra.</div>';
       searchResults.style.display = 'block';
       return;
     }
-    
-    resultsList.innerHTML = resultados.map(item => {
-      if (item.link && item.link !== '#') {
-        return `
-          <div class="result-card">
-            <h4>${item.titulo}</h4>
-            <p>${item.descricao}</p>
-            <a href="${item.link}">Ler mais →</a>
-          </div>
-        `;
-      } else if (item.tipo === 'entidade') {
-        return `
-          <div class="result-card">
-            <h4>${item.titulo}</h4>
-            <p>${item.descricao}</p>
-            <a href="#" onclick="loadStory('${item.id}'); closeMenu(); window.scrollTo({top: 0, behavior: 'smooth'}); return false;">Ver história →</a>
-          </div>
-        `;
-      }
-      return '';
-    }).join('');
-    
+    resultsList.innerHTML = resultados.slice(0, 24).map(item =>
+      '<div class="result-card"><h4>' + item.titulo + '</h4><p>' + item.descricao + '</p><a href="' + item.link + '">Ler mais →</a></div>'
+    ).join('');
     searchResults.style.display = 'block';
+    searchResults.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   searchButton.addEventListener('click', realizarBusca);

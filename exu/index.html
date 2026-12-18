@@ -49,7 +49,20 @@ ul { margin: 0 0 16px 22px; }
 .pix .pix-key { color: #FFD966; font-weight: 700; font-size: 1.1rem; word-break: break-all; }
 footer { text-align: center; padding: 24px 16px 32px; border-top: 1px solid #3a2a18; color: #b9a684; font-size: .9rem; }
 footer a { color: #FFD966; }
-@media (max-width: 600px) { h1 { font-size: 1.6rem; } main { padding: 24px 16px; } }</style>
+@media (max-width: 600px) { h1 { font-size: 1.6rem; } main { padding: 24px 16px; } }
+.relacionadas ul { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:12px; padding:0; }
+.relacionadas li { margin:0; background:#241a12; border:1px solid #3a2a18; border-radius:12px; transition:transform .2s,border-color .2s; }
+.relacionadas li:hover { transform:translateY(-3px); border-color:#8B0000; }
+.relacionadas a { display:block; padding:14px 16px; color:#FFD966; text-decoration:none; font-weight:600; }
+
+.lista-entidades { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; padding:0; }
+.lista-entidades li { margin:0; padding:0; overflow:hidden; transition:transform .2s,border-color .2s; }
+.lista-entidades li:hover { transform:translateY(-3px); border-color:#8B0000; }
+.lista-entidades a { display:block; padding:16px 18px; }
+.lista-entidades a strong { color:#FFD966; font-size:1.08rem; display:block; margin-bottom:6px; }
+.lista-entidades a span { color:#cbbd9d; font-size:.9rem; line-height:1.5; display:block; }
+.lista-entidades a:hover { text-decoration:none; }
+</style>
 <style>.destaque-produto { background: #241a12; border: 1px solid #FFD966; border-left: 4px solid #FFD966; border-radius: 10px; padding: 14px 18px; margin: 20px 0; }
 .destaque-produto p { margin: 0; }
 .destaque-produto a { color: #FFD966; font-weight: 700; white-space: nowrap; }
@@ -62,6 +75,7 @@ footer a { color: #FFD966; }
 .lista-entidades li { background: #241a12; border: 1px solid #3a2a18; border-radius: 10px; padding: 12px 18px; margin-bottom: 10px; }
 .lista-entidades a { font-size: 1.05rem; text-decoration: none; }
 .lista-entidades a:hover { text-decoration: underline; }</style>
+<link rel="icon" href="/seu-ze-pilintra/favicon.svg" type="image/svg+xml">
 </head>
 <body>
 <header class="topo">
@@ -83,21 +97,21 @@ footer a { color: #FFD966; }
 <figcaption>Exu</figcaption></figure>
   <h2>Todos os Exus do portal</h2>
   <ul class="lista-entidades">
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/7-facas/">Exu Sete Facas</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/brasa/">Exu Brasa</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/capa-preta/">Exu Capa Preta</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/caveira/">Exu Caveira</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/do-lodo/">Exu do Lodo</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/gira-mundo/">Exu Gira Mundo</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/marabo/">Exu Marabô</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/meia-noite/">Exu Meia-Noite</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/morcego/">Exu Morcego</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/pimenta/">Exu Pimenta</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/pingue-fogo/">Exu Pingue-Fogo</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/sete-encruzilhadas/">Exu Sete Encruzilhadas</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/tiriri/">Exu Tiriri</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/tranca-rua/">Exu Tranca Rua das Almas</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/veludo/">Exu Veludo</a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/7-facas/"><strong>Exu Sete Facas</strong><span>Exu Sete Facas – Exu Sete Facas é o executor da justiça rápida e o senhor do corte preciso. Ele domina o mistério das lâminas,…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/brasa/"><strong>Exu Brasa</strong><span>Exu Brasa – Exu Brasa é uma entidade de vibração intensamente ligada ao elemento fogo e à energia da transmutação instantânea.…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/capa-preta/"><strong>Exu Capa Preta</strong><span>Exu Capa Preta – Exu Capa Preta é uma das entidades mais enigmáticas e respeitadas dentro da hierarquia da Quimbanda. Ele é o s…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/caveira/"><strong>Exu Caveira</strong><span>Exu Caveira – Exu Caveira é o regente absoluto dos cemitérios e o guardião da transição entre a vida e a morte. Sua aparência e…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/do-lodo/"><strong>Exu do Lodo</strong><span>Exu do Lodo – Exu do Lodo é uma das entidades mais complexas e poderosas quando se trata de limpeza espiritual pesada. Sua ener…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/gira-mundo/"><strong>Exu Gira Mundo</strong><span>Exu Gira Mundo – Exu Gira Mundo é a entidade que rege o movimento incessante da vida e do universo. Como seu próprio nome indic…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/marabo/"><strong>Exu Marabô</strong><span>Exu Marabô – Exu Marabô é um dos guardiões mais respeitados e imponentes da linha de frente. Sua energia é densa, aristocrática…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/meia-noite/"><strong>Exu Meia-Noite</strong><span>Exu Meia-Noite – Exu Meia-Noite é o guardião do momento sagrado em que um dia termina e outro começa. Ele domina o mistério da…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/morcego/"><strong>Exu Morcego</strong><span>Exu Morcego – Exu Morcego é uma entidade de vibração única, pertencente à linha das almas e com forte atuação no elemento ar e…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/pimenta/"><strong>Exu Pimenta</strong><span>Exu Pimenta – Exu Pimenta é uma entidade de vibração vibrante e incisiva, mestre no uso das energias que servem para repelir at…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/pingue-fogo/"><strong>Exu Pingue-Fogo</strong><span>Exu Pingue-Fogo – Exu Pingue-Fogo é a entidade da rapidez e da prontidão. Sua energia é comparada à faísca que inicia a combust…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/sete-encruzilhadas/"><strong>Exu Sete Encruzilhadas</strong><span>Exu Sete Encruzilhadas – O Exu Sete Encruzilhadas é uma das entidades de maior hierarquia e comando dentro da linhagem de Exu.…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/tiriri/"><strong>Exu Tiriri</strong><span>Exu Tiriri – Exu Tiriri é um dos guardiões mais dinâmicos e vibrantes da linha de frente da Quimbanda. Conhecido por sua inteli…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/tranca-rua/"><strong>Exu Tranca Rua das Almas</strong><span>Exu Tranca Rua das Almas – Exu Tranca Rua das Almas não é um bloqueador de caminhos por capricho, mas o engenheiro da ordem esp…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/exu/veludo/"><strong>Exu Veludo</strong><span>Exu Veludo – Exu Veludo é uma das entidades mais sofisticadas e refinadas da Quimbanda. Sua energia é associada à nobreza e ao…</span></a></li>
   </ul>
   <section class="relacionadas">
     <h2>Outras categorias</h2>

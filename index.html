@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
   
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://cdnjs.cloudflare.com https://*.disqus.com https://*.disquscdn.com https://pagead2.googlesyndication.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://*.disquscdn.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https://placehold.co https://i.imgur.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.disquscdn.com https://referrer.disqus.com; connect-src 'self' https://www.google-analytics.com https://api.countapi.xyz https://pagead2.googlesyndication.com https://*.disqus.com https://*.disquscdn.com; frame-src https://disqus.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com; frame-ancestors 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://cdnjs.cloudflare.com https://*.disqus.com https://*.disquscdn.com https://pagead2.googlesyndication.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://*.disquscdn.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https://placehold.co https://i.imgur.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.disquscdn.com https://referrer.disqus.com; connect-src 'self' https://www.google-analytics.com https://pagead2.googlesyndication.com https://*.disqus.com https://*.disquscdn.com; frame-src https://disqus.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com; frame-ancestors 'none';">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta http-equiv="X-XSS-Protection" content="1; mode=block">
   <meta http-equiv="X-Frame-Options" content="DENY">
@@ -119,7 +119,7 @@
     .menu-btn span { font-size: 26px; color: white; }
     
     .sidebar { 
-      position: fixed; top: 0; left: -340px; width: 320px; height: 100%; 
+      position: fixed; top: 0; left: -340px; width: 320px; height: 100%; z-index: 1002; 
       background: rgba(255, 255, 255, 0.85);
       backdrop-filter: blur(15px);
       z-index: 1000; transition: 0.35s cubic-bezier(0.2, 0.9, 0.4, 1.1); 
@@ -137,7 +137,7 @@
     
     .sidebar-menu { list-style: none; padding: 16px 0; }
     .sidebar-menu li { border-bottom: 1px solid #f0e0d0; }
-    .sidebar-menu li a { display: block; padding: 14px 24px; color: #2c1810; text-decoration: none; font-weight: 500; transition: 0.2s; cursor: pointer; }
+    .sidebar-menu li a { display: block; padding: 11px 24px; color: #2c1810; text-decoration: none; font-weight: 500; transition: 0.2s; cursor: pointer; }
     .sidebar-menu li a:hover { background: #8B0000; color: white; padding-left: 28px; }
     
     .submenu { list-style: none; padding-left: 32px; background-color: #fef8f0; display: none; }
@@ -162,7 +162,7 @@
     h1 { color: #FFD966; font-size: 3.2rem; letter-spacing: -1px; }
     .subtitle { font-size: 1.2rem; color: #ffccaa; margin-top: 12px; }
     
-    .container { max-width: 1280px; margin: 0 auto; padding: 50px 30px; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 50px 30px 50px 84px; }
     
     .artigos-container {
       display: flex;
@@ -661,6 +661,7 @@
     }
     
     .voltar-topo {
+      opacity: 0; pointer-events: none; transition: opacity .3s;
       position: fixed; bottom: 30px; right: 25px; background: #8B0000; color: white;
       width: 52px; height: 52px; border-radius: 30px; display: flex; align-items: center;
       justify-content: center; text-decoration: none; font-size: 24px; z-index: 998;
@@ -909,6 +910,7 @@
 }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3208917613425678" crossorigin="anonymous"></script>
+<link rel="icon" href="/seu-ze-pilintra/favicon.svg" type="image/svg+xml">
 </head>
 <body>
 
@@ -924,7 +926,8 @@
 <div class="overlay" id="overlay"></div>
 
 <div class="sidebar" id="sidebar">
-  <div class="sidebar-header">
+  <div class="sidebar-header" style="position:relative;">
+    <button type="button" aria-label="Fechar menu" onclick="closeMenu()" style="position:absolute;top:14px;right:14px;width:38px;height:38px;border:none;border-radius:12px;background:rgba(255,255,255,.16);color:#fff;font-size:20px;line-height:1;cursor:pointer;">✕</button>
     <h3>⚡ Guardiões da Lei</h3>
     <p>Seu Zé Pilintra • Exus • Pombogiras</p>
   </div>
@@ -1286,14 +1289,10 @@
   É proibida a reprodução total ou parcial sem autorização prévia.<br>
   <a href="privacidade.html" style="color: #FFD966;">🔒 Política de Privacidade</a>
 </div>
-    <div class="contador-visitas">
-  <i class="fas fa-eye"></i> Visitantes: <span id="contador">0</span>
-</div>
   </footer>
 </div>
 
 <a href="#" class="voltar-topo" id="backToTop">↑</a>
-<div class="security-badge">🛡️ Proteção Ativa | Conteúdo Seguro</div>
 
 <script>
   const frasesMotivacao = [
@@ -2674,17 +2673,6 @@ Laroyê, Seu Zé Pilintra! Que sua luz, seu sorriso e seu lenço branco limpem a
     return data.toLocaleDateString('pt-BR');
   }
   
-  function loadComments() { 
-    let comments = JSON.parse(localStorage.getItem('zeComments') || '[]'); 
-    if (comments.length === 0) {
-      comments = [
-        { name: "Maria da Fé", city: "São Paulo", text: "Salve Seu Zé! Sempre me ajudou a abrir caminhos.", date: new Date(Date.now() - 2 * 24 * 60 * 60 * 1000).toISOString() },
-        { name: "João de Exu", city: "Rio de Janeiro", text: "Guardião da lei, obrigado pelas proteções!", date: new Date(Date.now() - 5 * 24 * 60 * 60 * 1000).toISOString() }
-      ];
-      localStorage.setItem('zeComments', JSON.stringify(comments));
-    }
-    renderComments(comments); 
-  }
   
   function renderComments(comments) { 
     const commentList = document.getElementById('commentList');
@@ -2703,40 +2691,6 @@ Laroyê, Seu Zé Pilintra! Que sua luz, seu sorriso e seu lenço branco limpem a
     }).join(''); 
   }
   
-  function addComment() {
-    const nameInput = document.getElementById('commentName');
-    const cityInput = document.getElementById('commentCity');
-    const textInput = document.getElementById('commentText');
-    
-    const name = nameInput.value.trim();
-    const city = cityInput.value.trim();
-    const text = textInput.value.trim();
-    
-    if (!text) {
-      alert('Por favor, escreva uma mensagem!');
-      return;
-    }
-    
-    const comments = JSON.parse(localStorage.getItem('zeComments') || '[]');
-    comments.push({
-      name: name || 'Anônimo',
-      city: city || '',
-      text: text,
-      date: new Date().toISOString()
-    });
-    
-    localStorage.setItem('zeComments', JSON.stringify(comments));
-    renderComments(comments);
-    
-    nameInput.value = '';
-    cityInput.value = '';
-    textInput.value = '';
-    
-    const btn = document.getElementById('submitComment');
-    const originalText = btn.innerHTML;
-    btn.innerHTML = '<i class="fas fa-check"></i> Enviado!';
-    setTimeout(() => { btn.innerHTML = originalText; }, 2000);
-  }
   
   let likeCount = localStorage.getItem('zeLikes') ? parseInt(localStorage.getItem('zeLikes')) : 0;
   const likeButton = document.getElementById('likeButton');
@@ -2814,6 +2768,15 @@ Laroyê, Seu Zé Pilintra! Que sua luz, seu sorriso e seu lenço branco limpem a
   
   const backBtn = document.getElementById('backToTop');
   if (backBtn) {
+    const toggleBackBtn = () => {
+      const show = window.scrollY > 600;
+      backBtn.style.opacity = show ? '1' : '0';
+      backBtn.style.pointerEvents = show ? 'auto' : 'none';
+    };
+    window.addEventListener('scroll', toggleBackBtn, { passive: true });
+    toggleBackBtn();
+  }
+  if (backBtn) {
     backBtn.addEventListener('click', (e) => { 
       e.preventDefault(); 
       window.scrollTo({ top: 0, behavior: 'smooth' }); 
@@ -2821,13 +2784,10 @@ Laroyê, Seu Zé Pilintra! Que sua luz, seu sorriso e seu lenço branco limpem a
     });
   }
   
-  const submitCommentBtn = document.getElementById('submitComment');
-  if (submitCommentBtn) submitCommentBtn.addEventListener('click', addComment);
   
   document.addEventListener('DOMContentLoaded', function() {
   carregarMenu();
   loadStory('ze-pilintra');
-  loadComments();
 });
 
   // ==================== SISTEMA DE BUSCA ====================
@@ -3725,22 +3685,7 @@ if (marinheirosToggle && marinheirosSubmenu) {
     if (arrow) arrow.classList.toggle('rotated');
   });
 }
-  // ========================= CONTADOR DE VISITAS =========================
-async function atualizarContador() {
-    const contadorElemento = document.getElementById('contador');
-    if (!contadorElemento) return;
-    const url = 'https://api.countapi.xyz/hit/alexgaier-seu-ze-pilintra/visitas';
-    try {
-        const resposta = await fetch(url);
-        const dados = await resposta.json();
-        contadorElemento.innerText = dados.value;
-    } catch (erro) {
-        console.log('Erro ao carregar contador:', erro);
-        contadorElemento.innerText = '?';
-    }
-}
-atualizarContador();
-
+  
 // ========== CANDOMBLÉ ==========
 const candombleToggle = document.getElementById('candombleToggle');
 const candombleSubmenu = document.getElementById('candombleSubmenu');

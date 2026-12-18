@@ -49,7 +49,20 @@ ul { margin: 0 0 16px 22px; }
 .pix .pix-key { color: #FFD966; font-weight: 700; font-size: 1.1rem; word-break: break-all; }
 footer { text-align: center; padding: 24px 16px 32px; border-top: 1px solid #3a2a18; color: #b9a684; font-size: .9rem; }
 footer a { color: #FFD966; }
-@media (max-width: 600px) { h1 { font-size: 1.6rem; } main { padding: 24px 16px; } }</style>
+@media (max-width: 600px) { h1 { font-size: 1.6rem; } main { padding: 24px 16px; } }
+.relacionadas ul { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:12px; padding:0; }
+.relacionadas li { margin:0; background:#241a12; border:1px solid #3a2a18; border-radius:12px; transition:transform .2s,border-color .2s; }
+.relacionadas li:hover { transform:translateY(-3px); border-color:#8B0000; }
+.relacionadas a { display:block; padding:14px 16px; color:#FFD966; text-decoration:none; font-weight:600; }
+
+.lista-entidades { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; padding:0; }
+.lista-entidades li { margin:0; padding:0; overflow:hidden; transition:transform .2s,border-color .2s; }
+.lista-entidades li:hover { transform:translateY(-3px); border-color:#8B0000; }
+.lista-entidades a { display:block; padding:16px 18px; }
+.lista-entidades a strong { color:#FFD966; font-size:1.08rem; display:block; margin-bottom:6px; }
+.lista-entidades a span { color:#cbbd9d; font-size:.9rem; line-height:1.5; display:block; }
+.lista-entidades a:hover { text-decoration:none; }
+</style>
 <style>.destaque-produto { background: #241a12; border: 1px solid #FFD966; border-left: 4px solid #FFD966; border-radius: 10px; padding: 14px 18px; margin: 20px 0; }
 .destaque-produto p { margin: 0; }
 .destaque-produto a { color: #FFD966; font-weight: 700; white-space: nowrap; }
@@ -62,6 +75,7 @@ footer a { color: #FFD966; }
 .lista-entidades li { background: #241a12; border: 1px solid #3a2a18; border-radius: 10px; padding: 12px 18px; margin-bottom: 10px; }
 .lista-entidades a { font-size: 1.05rem; text-decoration: none; }
 .lista-entidades a:hover { text-decoration: underline; }</style>
+<link rel="icon" href="/seu-ze-pilintra/favicon.svg" type="image/svg+xml">
 </head>
 <body>
 <header class="topo">
@@ -83,21 +97,21 @@ footer a { color: #FFD966; }
 <figcaption>Preto-Velho</figcaption></figure>
   <h2>Todos os Pretos-Velhos do portal</h2>
   <ul class="lista-entidades">
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-andre/">Pai André de Aruanda</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-antonio/">Pai Antônio de Aruanda</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-benedito/">Pai Benedito de Aruanda</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-carlos/">Pai Carlos de Aruanda</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-francisco/">Pai Francisco de Aruanda</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-geronimo/">Pai Gerônimo de Aruanda</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-joao/">Pai João de Aruanda</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-joaquim/">Pai Joaquim de Aruanda</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-jose/">Pai José de Aruanda</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-luiz/">Pai Luiz de Aruanda</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-manuel/">Pai Manuel de Aruanda</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-miguel/">Pai Miguel de Aruanda</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-pedro/">Pai Pedro de Aruanda</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-sebastiao/">Pai Sebastião de Aruanda</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-tome/">Pai Tomé de Aruanda</a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-andre/"><strong>Pai André de Aruanda</strong><span>Pai André de Aruanda é o Preto-Velho da amizade espiritual. Ele não vem como um sábio antigo, mas como um amigo que senta ao se…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-antonio/"><strong>Pai Antônio de Aruanda</strong><span>Pai Antônio de Aruanda é o Preto-Velho das águas. Ele trabalha com a energia líquida das emoções — choro, mágoa, tristeza profu…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-benedito/"><strong>Pai Benedito de Aruanda</strong><span>Pai Benedito de Aruanda é um Preto-Velho conhecido por sua doçura e sua paciência infinita. Ele é o curador das dores emocionai…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-carlos/"><strong>Pai Carlos de Aruanda</strong><span>Pai Carlos de Aruanda é o Preto-Velho da justiça espiritual. Ele atua em causas trabalhistas, judiciais, em situações onde a pe…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-francisco/"><strong>Pai Francisco de Aruanda</strong><span>Pai Francisco de Aruanda é o Preto-Velho da simplicidade. Ele ensina que a felicidade não está nas coisas que se compra, mas na…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-geronimo/"><strong>Pai Gerônimo de Aruanda</strong><span>Pai Gerônimo de Aruanda é o Preto-Velho que atua na libertação de vícios e amarras espirituais. Ele ajuda pessoas presas a álco…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-joao/"><strong>Pai João de Aruanda</strong><span>Pai João de Aruanda é um dos Pretos-Velhos mais respeitados e queridos na Umbanda. Sua energia é mansa, acolhedora e profundame…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-joaquim/"><strong>Pai Joaquim de Aruanda</strong><span>Pai Joaquim de Aruanda é o Preto-Velho orientador. Ele não resolve os problemas do consulente — ele ensina a resolver. Sua sabe…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-jose/"><strong>Pai José de Aruanda</strong><span>Pai José de Aruanda é o Preto-Velho especialista em questões familiares. Ele é conhecido como o conselheiro da paz, aquele que…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-luiz/"><strong>Pai Luiz de Aruanda</strong><span>Pai Luiz de Aruanda é o Preto-Velho da misericórdia. Ele ensina que o perdão não é para o outro — é para si mesmo. Quem guarda…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-manuel/"><strong>Pai Manuel de Aruanda</strong><span>Pai Manuel de Aruanda é o Preto-Velho protetor das crianças. Ele tem um amor enorme pelos pequenos, especialmente aqueles que s…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-miguel/"><strong>Pai Miguel de Aruanda</strong><span>Pai Miguel de Aruanda é o Preto-Velho guardião das almas. Ele atua como protetor espiritual, especialmente em momentos de deses…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-pedro/"><strong>Pai Pedro de Aruanda</strong><span>Pai Pedro de Aruanda é o Preto-Velho da paciência. Ele atua com pessoas ansiosas, impacientes, que sofrem por antecipação.</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-sebastiao/"><strong>Pai Sebastião de Aruanda</strong><span>Pai Sebastião de Aruanda é o Preto-Velho curandeiro. Especialista em doenças do corpo e do espírito, ele conhece o poder de cad…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/preto-velho/pai-tome/"><strong>Pai Tomé de Aruanda</strong><span>Pai Tomé de Aruanda é o Preto-Velho da perseverança. Ele ensina que não desistir é o maior ato de fé. Sua energia é de quem tra…</span></a></li>
   </ul>
   <section class="relacionadas">
     <h2>Outras categorias</h2>

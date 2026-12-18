@@ -49,7 +49,20 @@ ul { margin: 0 0 16px 22px; }
 .pix .pix-key { color: #FFD966; font-weight: 700; font-size: 1.1rem; word-break: break-all; }
 footer { text-align: center; padding: 24px 16px 32px; border-top: 1px solid #3a2a18; color: #b9a684; font-size: .9rem; }
 footer a { color: #FFD966; }
-@media (max-width: 600px) { h1 { font-size: 1.6rem; } main { padding: 24px 16px; } }</style>
+@media (max-width: 600px) { h1 { font-size: 1.6rem; } main { padding: 24px 16px; } }
+.relacionadas ul { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:12px; padding:0; }
+.relacionadas li { margin:0; background:#241a12; border:1px solid #3a2a18; border-radius:12px; transition:transform .2s,border-color .2s; }
+.relacionadas li:hover { transform:translateY(-3px); border-color:#8B0000; }
+.relacionadas a { display:block; padding:14px 16px; color:#FFD966; text-decoration:none; font-weight:600; }
+
+.lista-entidades { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; padding:0; }
+.lista-entidades li { margin:0; padding:0; overflow:hidden; transition:transform .2s,border-color .2s; }
+.lista-entidades li:hover { transform:translateY(-3px); border-color:#8B0000; }
+.lista-entidades a { display:block; padding:16px 18px; }
+.lista-entidades a strong { color:#FFD966; font-size:1.08rem; display:block; margin-bottom:6px; }
+.lista-entidades a span { color:#cbbd9d; font-size:.9rem; line-height:1.5; display:block; }
+.lista-entidades a:hover { text-decoration:none; }
+</style>
 <style>.destaque-produto { background: #241a12; border: 1px solid #FFD966; border-left: 4px solid #FFD966; border-radius: 10px; padding: 14px 18px; margin: 20px 0; }
 .destaque-produto p { margin: 0; }
 .destaque-produto a { color: #FFD966; font-weight: 700; white-space: nowrap; }
@@ -62,6 +75,7 @@ footer a { color: #FFD966; }
 .lista-entidades li { background: #241a12; border: 1px solid #3a2a18; border-radius: 10px; padding: 12px 18px; margin-bottom: 10px; }
 .lista-entidades a { font-size: 1.05rem; text-decoration: none; }
 .lista-entidades a:hover { text-decoration: underline; }</style>
+<link rel="icon" href="/seu-ze-pilintra/favicon.svg" type="image/svg+xml">
 </head>
 <body>
 <header class="topo">
@@ -83,16 +97,16 @@ footer a { color: #FFD966; }
 <figcaption>Marinheiro</figcaption></figure>
   <h2>Todos os Marinheiros do portal</h2>
   <ul class="lista-entidades">
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/almirante/">Marinheiro Almirante</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/araguaia/">Marinheiro Araguaia</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/do-mar/">Marinheiro do Mar</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/estrela-mar/">Marinheiro Estrela do Mar</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/joao-ondas/">Marinheiro João das Ondas</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/mar-calmo/">Marinheiro Mar Calmo</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/paraiba/">Marinheiro Paraíba</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/sao-pedro/">Marinheiro São Pedro</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/sete-mares/">Marinheiro Sete Mares</a></li>
-    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/vento-bom/">Marinheiro Vento Bom</a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/almirante/"><strong>Marinheiro Almirante</strong><span>Marinheiro Almirante é um espírito de liderança nos mares. Ele representa a autoridade espiritual sobre as águas e a capacidade…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/araguaia/"><strong>Marinheiro Araguaia</strong><span>Marinheiro Araguaia é um espírito protetor dos rios sagrados do Brasil. Ele representa a força das águas correntes e a conexão…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/do-mar/"><strong>Marinheiro do Mar</strong><span>Marinheiro do Mar é um espírito protetor das águas doces — rios, lagos, lagoas e nascentes. Ele representa a pureza e a vitalid…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/estrela-mar/"><strong>Marinheiro Estrela do Mar</strong><span>Marinheiro Estrela do Mar é um espírito que guia os navegantes através das estrelas. Ele representa a luz que ilumina o caminho…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/joao-ondas/"><strong>Marinheiro João das Ondas</strong><span>Marinheiro João das Ondas é um espírito protetor dos mares e oceanos. Ele representa a coragem dos navegantes e a proteção divi…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/mar-calmo/"><strong>Marinheiro Mar Calmo</strong><span>Marinheiro Mar Calmo é um espírito da tranquilidade e da paz. Ele representa a serenidade que vem após as tempestades e a capac…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/paraiba/"><strong>Marinheiro Paraíba</strong><span>Marinheiro Paraíba é um espírito protetor dos pescadores. Ele representa a fartura que vem do mar e a coragem de quem enfrenta…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/sao-pedro/"><strong>Marinheiro São Pedro</strong><span>Marinheiro São Pedro é um espírito amigo dos navegantes. Ele representa a proteção divina nas viagens marítimas e a confiança n…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/sete-mares/"><strong>Marinheiro Sete Mares</strong><span>Marinheiro Sete Mares é um espírito das águas profundas. Ele representa a sabedoria que vem das profundezas e a capacidade de n…</span></a></li>
+    <li><a href="https://alexgaier.github.io/seu-ze-pilintra/marinheiro/vento-bom/"><strong>Marinheiro Vento Bom</strong><span>Marinheiro Vento Bom é um espírito dos ventos favoráveis. Ele representa a energia que impulsiona, a mudança positiva e a sorte…</span></a></li>
   </ul>
   <section class="relacionadas">
     <h2>Outras categorias</h2>

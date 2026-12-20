@@ -911,6 +911,10 @@
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3208917613425678" crossorigin="anonymous"></script>
 <link rel="icon" href="/seu-ze-pilintra/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/seu-ze-pilintra/manifest.webmanifest">
+<meta name="theme-color" content="#8B0000">
+<link rel="apple-touch-icon" href="/seu-ze-pilintra/icon-192.png">
+
 </head>
 <body>
 
@@ -3975,6 +3979,28 @@ if (typeof conteudosBusca !== 'undefined' && conteudosBusca) {
     }
   });
 }
+</script>
+<script>
+// Piloto PWA: registra o service worker e oferece instalar o app
+(function(){
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function(){
+      navigator.serviceWorker.register('/seu-ze-pilintra/sw.js').catch(function(){});
+    });
+  }
+  var deferred=null;
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault(); deferred=e;
+    if (document.getElementById('btn-instalar-app')) return;
+    var b=document.createElement('button');
+    b.id='btn-instalar-app'; b.type='button';
+    b.textContent='📲 Instalar o app Seu Zé Pilintra';
+    b.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:84px;z-index:1003;background:#8B0000;color:#FFD966;border:2px solid #FFD966;border-radius:999px;padding:12px 20px;font-size:1rem;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.35);cursor:pointer';
+    b.onclick=function(){ b.remove(); if(deferred){ deferred.prompt(); deferred=null; } };
+    document.body.appendChild(b);
+    setTimeout(function(){ if(b.parentNode) b.remove(); }, 30000);
+  });
+})();
 </script>
 </body>
 </html>

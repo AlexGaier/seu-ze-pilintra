@@ -1090,6 +1090,7 @@
 
   <li><a href="sobre.html">🙏 Sobre Mim</a></li>
   <li><a href="#contato">📞 Contato</a></li>
+  <li><a href="#" id="menu-instalar-app">📲 Instalar o App</a></li>
 </ul>
 </div>
 
@@ -3991,15 +3992,10 @@ if (typeof conteudosBusca !== 'undefined' && conteudosBusca) {
   var deferred=null;
   window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred=e; });
   window.addEventListener('appinstalled', function(){
-    var b=document.getElementById('btn-instalar-app'); if(b) b.remove();
+    var b=document.getElementById('menu-instalar-app'); if(b&&b.parentNode) b.parentNode.remove();
   });
   // Ja esta rodando como app instalado? Nao mostra o botao.
   if (window.matchMedia('(display-mode: standalone)').matches) return;
-  // Respeita quem fechou o botao nos ultimos 7 dias
-  try {
-    var fechado=localStorage.getItem('pwa-btn-fechado');
-    if (fechado && (Date.now()-parseInt(fechado,10)) < 7*24*60*60*1000) return;
-  } catch(e){}
   function mostrarAjuda(){
     if (document.getElementById('pwa-ajuda')) return;
     var d=document.createElement('div');
@@ -4018,29 +4014,18 @@ if (typeof conteudosBusca !== 'undefined' && conteudosBusca) {
     d.onclick=function(ev){ if(ev.target===d) d.remove(); };
   }
   function criarBotao(){
-    if (document.getElementById('btn-instalar-app')) return;
-    var wrap=document.createElement('div');
-    wrap.id='btn-instalar-app';
-    wrap.style.cssText='position:fixed;left:14px;bottom:84px;z-index:1003';
-    var b=document.createElement('button');
-    b.type='button';
-    b.setAttribute('aria-label','Instalar o app Seu Zé Pilintra');
-    b.title='Instalar o app Seu Zé Pilintra';
-    b.innerHTML='<span style="display:block;font-size:1.35rem;line-height:1">📲</span><span style="display:block;font-size:.58rem;font-weight:700;letter-spacing:.02em;margin-top:2px">APP</span>';
-    b.style.cssText='width:56px;height:56px;border-radius:50%;background:#8B0000;color:#FFD966;border:2px solid #FFD966;box-shadow:0 6px 20px rgba(0,0,0,.35);cursor:pointer;padding:0';
-    b.onclick=function(){
+    var item=document.getElementById('menu-instalar-app');
+    if (!item) return;
+    if (window.matchMedia('(display-mode: standalone)').matches) {
+      if (item.parentNode) item.parentNode.remove();
+      return;
+    }
+    item.addEventListener('click', function(ev){
+      ev.preventDefault();
+      if (typeof closeMenu==='function') closeMenu();
       if (deferred) { deferred.prompt(); deferred=null; }
       else { mostrarAjuda(); }
-    };
-    var x=document.createElement('button');
-    x.type='button'; x.textContent='✕'; x.setAttribute('aria-label','Fechar');
-    x.style.cssText='position:absolute;top:-7px;right:-7px;width:20px;height:20px;border-radius:50%;background:#2c1810;color:#FFD966;border:1px solid #FFD966;font-size:.65rem;cursor:pointer;padding:0;line-height:1';
-    x.onclick=function(){
-      wrap.remove();
-      try{ localStorage.setItem('pwa-btn-fechado', String(Date.now())); }catch(e){}
-    };
-    wrap.appendChild(b); wrap.appendChild(x);
-    document.body.appendChild(wrap);
+    });
   }
   if (document.readyState==='loading') document.addEventListener('DOMContentLoaded', criarBotao);
   else criarBotao();

@@ -3981,7 +3981,7 @@ if (typeof conteudosBusca !== 'undefined' && conteudosBusca) {
 }
 </script>
 <script>
-// Piloto PWA: registra o service worker e oferece instalar o app
+// Piloto PWA: service worker + botao fixo de instalar na tela inicial
 (function(){
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function(){
@@ -3989,17 +3989,58 @@ if (typeof conteudosBusca !== 'undefined' && conteudosBusca) {
     });
   }
   var deferred=null;
-  window.addEventListener('beforeinstallprompt', function(e){
-    e.preventDefault(); deferred=e;
-    if (document.getElementById('btn-instalar-app')) return;
-    var b=document.createElement('button');
-    b.id='btn-instalar-app'; b.type='button';
-    b.textContent='📲 Instalar o app Seu Zé Pilintra';
-    b.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:84px;z-index:1003;background:#8B0000;color:#FFD966;border:2px solid #FFD966;border-radius:999px;padding:12px 20px;font-size:1rem;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.35);cursor:pointer';
-    b.onclick=function(){ b.remove(); if(deferred){ deferred.prompt(); deferred=null; } };
-    document.body.appendChild(b);
-    setTimeout(function(){ if(b.parentNode) b.remove(); }, 30000);
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred=e; });
+  window.addEventListener('appinstalled', function(){
+    var b=document.getElementById('btn-instalar-app'); if(b) b.remove();
   });
+  // Ja esta rodando como app instalado? Nao mostra o botao.
+  if (window.matchMedia('(display-mode: standalone)').matches) return;
+  // Respeita quem fechou o botao nos ultimos 7 dias
+  try {
+    var fechado=localStorage.getItem('pwa-btn-fechado');
+    if (fechado && (Date.now()-parseInt(fechado,10)) < 7*24*60*60*1000) return;
+  } catch(e){}
+  function mostrarAjuda(){
+    if (document.getElementById('pwa-ajuda')) return;
+    var d=document.createElement('div');
+    d.id='pwa-ajuda';
+    d.style.cssText='position:fixed;inset:0;z-index:1004;background:rgba(0,0,0,.65);display:flex;align-items:center;justify-content:center;padding:20px';
+    d.innerHTML='<div style="background:#faf7f2;color:#2c1810;border:2px solid #FFD966;border-radius:16px;max-width:420px;padding:22px;line-height:1.6">'
+      +'<h3 style="margin:0 0 10px;color:#8B0000">📲 Instalar o app</h3>'
+      +'<p style="margin:0 0 8px">1. Toque nos <b>três pontinhos ⋮</b> do Chrome, no canto superior.</p>'
+      +'<p style="margin:0 0 8px">2. Toque em <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.</p>'
+      +'<p style="margin:0 0 8px">3. Confirme em <b>Instalar</b>. O ícone aparece na tela do celular.</p>'
+      +'<p style="margin:0 0 14px">Se a opção não aparecer, recarregue a página e tente de novo.</p>'
+      +'<button type="button" id="pwa-ajuda-fechar" style="background:#8B0000;color:#FFD966;border:none;border-radius:999px;padding:10px 22px;font-weight:700;cursor:pointer">Entendi</button></div>';
+    document.body.appendChild(d);
+    document.getElementById('pwa-ajuda-fechar').onclick=function(){ d.remove(); };
+    d.onclick=function(ev){ if(ev.target===d) d.remove(); };
+  }
+  function criarBotao(){
+    if (document.getElementById('btn-instalar-app')) return;
+    var wrap=document.createElement('div');
+    wrap.id='btn-instalar-app';
+    wrap.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:84px;z-index:1003;display:flex;align-items:center;gap:0;background:#8B0000;border:2px solid #FFD966;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.35);overflow:hidden';
+    var b=document.createElement('button');
+    b.type='button';
+    b.textContent='📲 Instalar o app Seu Zé Pilintra';
+    b.style.cssText='background:transparent;color:#FFD966;border:none;padding:12px 8px 12px 20px;font-size:1rem;font-weight:700;cursor:pointer;white-space:nowrap';
+    b.onclick=function(){
+      if (deferred) { deferred.prompt(); deferred=null; }
+      else { mostrarAjuda(); }
+    };
+    var x=document.createElement('button');
+    x.type='button'; x.textContent='✕'; x.setAttribute('aria-label','Fechar');
+    x.style.cssText='background:transparent;color:#FFD966;border:none;padding:12px 16px 12px 8px;font-size:1rem;cursor:pointer';
+    x.onclick=function(){
+      wrap.remove();
+      try{ localStorage.setItem('pwa-btn-fechado', String(Date.now())); }catch(e){}
+    };
+    wrap.appendChild(b); wrap.appendChild(x);
+    document.body.appendChild(wrap);
+  }
+  if (document.readyState==='loading') document.addEventListener('DOMContentLoaded', criarBotao);
+  else criarBotao();
 })();
 </script>
 </body>

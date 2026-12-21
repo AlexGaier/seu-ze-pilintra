@@ -4023,8 +4023,8 @@ if (typeof conteudosBusca !== 'undefined' && conteudosBusca) {
     wrap.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:84px;z-index:1003;display:flex;align-items:center;gap:0;background:#8B0000;border:2px solid #FFD966;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.35);overflow:hidden';
     var b=document.createElement('button');
     b.type='button';
-    b.textContent='📲 Instalar o app Seu Zé Pilintra';
-    b.style.cssText='background:transparent;color:#FFD966;border:none;padding:12px 8px 12px 20px;font-size:1rem;font-weight:700;cursor:pointer;white-space:nowrap';
+    b.innerHTML='<span style="display:block;font-size:1rem;font-weight:700">📲 Instalar o app Seu Zé Pilintra</span><span style="display:block;font-size:.78rem;font-weight:400;color:#faf7f2">Tenha orações e ensinamentos sempre à mão, até sem internet</span>';
+    b.style.cssText='background:transparent;color:#FFD966;border:none;padding:10px 8px 10px 20px;cursor:pointer;text-align:left;line-height:1.35';
     b.onclick=function(){
       if (deferred) { deferred.prompt(); deferred=null; }
       else { mostrarAjuda(); }

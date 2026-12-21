@@ -4006,7 +4006,8 @@ if (typeof conteudosBusca !== 'undefined' && conteudosBusca) {
     d.id='pwa-ajuda';
     d.style.cssText='position:fixed;inset:0;z-index:1004;background:rgba(0,0,0,.65);display:flex;align-items:center;justify-content:center;padding:20px';
     d.innerHTML='<div style="background:#faf7f2;color:#2c1810;border:2px solid #FFD966;border-radius:16px;max-width:420px;padding:22px;line-height:1.6">'
-      +'<h3 style="margin:0 0 10px;color:#8B0000">📲 Instalar o app</h3>'
+      +'<h3 style="margin:0 0 10px;color:#8B0000">📲 Instalar o app Seu Zé Pilintra</h3>'
+      +'<p style="margin:0 0 12px">Tenha orações e ensinamentos sempre à mão, até sem internet.</p>'
       +'<p style="margin:0 0 8px">1. Toque nos <b>três pontinhos ⋮</b> do Chrome, no canto superior.</p>'
       +'<p style="margin:0 0 8px">2. Toque em <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.</p>'
       +'<p style="margin:0 0 8px">3. Confirme em <b>Instalar</b>. O ícone aparece na tela do celular.</p>'
@@ -4020,18 +4021,20 @@ if (typeof conteudosBusca !== 'undefined' && conteudosBusca) {
     if (document.getElementById('btn-instalar-app')) return;
     var wrap=document.createElement('div');
     wrap.id='btn-instalar-app';
-    wrap.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:84px;z-index:1003;display:flex;align-items:center;gap:0;background:#8B0000;border:2px solid #FFD966;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.35);overflow:hidden';
+    wrap.style.cssText='position:fixed;left:14px;bottom:84px;z-index:1003';
     var b=document.createElement('button');
     b.type='button';
-    b.innerHTML='<span style="display:block;font-size:1rem;font-weight:700">📲 Instalar o app Seu Zé Pilintra</span><span style="display:block;font-size:.78rem;font-weight:400;color:#faf7f2">Tenha orações e ensinamentos sempre à mão, até sem internet</span>';
-    b.style.cssText='background:transparent;color:#FFD966;border:none;padding:10px 8px 10px 20px;cursor:pointer;text-align:left;line-height:1.35';
+    b.setAttribute('aria-label','Instalar o app Seu Zé Pilintra');
+    b.title='Instalar o app Seu Zé Pilintra';
+    b.innerHTML='<span style="display:block;font-size:1.35rem;line-height:1">📲</span><span style="display:block;font-size:.58rem;font-weight:700;letter-spacing:.02em;margin-top:2px">APP</span>';
+    b.style.cssText='width:56px;height:56px;border-radius:50%;background:#8B0000;color:#FFD966;border:2px solid #FFD966;box-shadow:0 6px 20px rgba(0,0,0,.35);cursor:pointer;padding:0';
     b.onclick=function(){
       if (deferred) { deferred.prompt(); deferred=null; }
       else { mostrarAjuda(); }
     };
     var x=document.createElement('button');
     x.type='button'; x.textContent='✕'; x.setAttribute('aria-label','Fechar');
-    x.style.cssText='background:transparent;color:#FFD966;border:none;padding:12px 16px 12px 8px;font-size:1rem;cursor:pointer';
+    x.style.cssText='position:absolute;top:-7px;right:-7px;width:20px;height:20px;border-radius:50%;background:#2c1810;color:#FFD966;border:1px solid #FFD966;font-size:.65rem;cursor:pointer;padding:0;line-height:1';
     x.onclick=function(){
       wrap.remove();
       try{ localStorage.setItem('pwa-btn-fechado', String(Date.now())); }catch(e){}

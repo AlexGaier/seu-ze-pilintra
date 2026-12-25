@@ -1,11 +1,10 @@
 // Service worker do piloto PWA — Seu Zé Pilintra
-const CACHE = 'ze-pilintra-v1';
+const CACHE = 'ze-pilintra-v2';
 const CORE = [
   '/seu-ze-pilintra/',
   '/seu-ze-pilintra/index.html',
   '/seu-ze-pilintra/manifest.webmanifest',
-  '/seu-ze-pilintra/icon-192.png',
-  '/seu-ze-pilintra/icon-512.png',
+  '/seu-ze-pilintra/icon.svg',
   '/seu-ze-pilintra/favicon.svg',
   '/seu-ze-pilintra/ebooks.html',
   '/seu-ze-pilintra/produtos.html',

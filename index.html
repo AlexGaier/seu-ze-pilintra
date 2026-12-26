@@ -1,10 +1,19 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FCSE79NZG8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FCSE79NZG8');
+</script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
   
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://cdnjs.cloudflare.com https://*.disqus.com https://*.disquscdn.com https://pagead2.googlesyndication.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://*.disquscdn.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https://placehold.co https://i.imgur.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.disquscdn.com https://referrer.disqus.com; connect-src 'self' https://www.google-analytics.com https://pagead2.googlesyndication.com https://*.disqus.com https://*.disquscdn.com; frame-src https://disqus.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com; frame-ancestors 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://cdnjs.cloudflare.com https://*.disqus.com https://*.disquscdn.com https://pagead2.googlesyndication.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://*.disquscdn.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com https://placehold.co https://i.imgur.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.disquscdn.com https://referrer.disqus.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://pagead2.googlesyndication.com https://*.disqus.com https://*.disquscdn.com; frame-src https://disqus.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com; frame-ancestors 'none';">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta http-equiv="X-XSS-Protection" content="1; mode=block">
   <meta http-equiv="X-Frame-Options" content="DENY">
@@ -14,14 +23,7 @@
   
   <!-- Font Awesome Ícones -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L0YWGMD7Q7"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-L0YWGMD7Q7');
-  </script>
+
   
   <title>Seu Zé Pilintra – História, Orações, Exus e Pombagiras</title>
   <meta name="description" content="Conheça a verdadeira história de Seu Zé Pilintra. Acesse orações poderosas, pontos cantados e ensinamentos sobre Exus, Pombagiras e Umbanda.">
@@ -1133,7 +1135,7 @@
     <h2>Os 22 e-books por R$ 99,90</h2>
     <p>A biblioteca inteira do portal: 1.774 páginas, em edição ilustrada, com imagem própria em cada capítulo. Um a um sairia <s>R$ 437,80</s> — ou cada e-book avulso por R$ 19,90. <span class="ebook-preco">R$ 99,90</span></p>
     <a class="ebook-botao" href="/seu-ze-pilintra/ebooks.html">👉 Quero a Coleção Completa</a>
-    <a class="ebook-botao" href="/seu-ze-pilintra/amostra-gratis.html">🎁 Ver amostra grátis</a>
+    <a class="ebook-botao" href="/seu-ze-pilintra/amostra-gratis.html" onclick="gtag('event','ver_amostra_gratis')">🎁 Ver amostra grátis</a>
   </div>
 </div>
 

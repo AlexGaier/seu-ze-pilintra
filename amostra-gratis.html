@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FCSE79NZG8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FCSE79NZG8');
+</script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Amostra Grátis — Coleção Completa | Seu Zé Pilintra</title>
@@ -33,7 +42,7 @@ iframe{width:100%;height:75vh;border:2px solid #d4af37;border-radius:12px;backgr
 </header>
 <main>
 <div class="acoes">
-<a class="botao" id="baixar" href="#" download="Amostra-Gratis-Colecao-Completa-Seu-Ze-Pilintra.pdf">⬇️ Baixar a amostra grátis (PDF)</a>
+<a class="botao" id="baixar" href="#" download="Amostra-Gratis-Colecao-Completa-Seu-Ze-Pilintra.pdf" onclick="gtag('event','download_amostra_gratis')">⬇️ Baixar a amostra grátis (PDF)</a>
 <a class="botao secundario" href="/seu-ze-pilintra/ebooks.html">📚 Ver a Coleção Completa — R$ 99,90</a>
 </div>
 <p class="aviso" id="carregando">Carregando a amostra…</p>
